@@ -2175,7 +2175,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Zdobioną stronę odtworzono z fotografii. Kształt misy dopasowano do zachowanej krawędzi. Spód pochodzi z rekonstrukcji. Geometria uzupełnienia jest przybliżona.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_rekonstrukcja": {
+    "trojkaty": 13104072,
+    "spod": "porownanie-rendery/MAL_I_93_highpoly_rekonstrukcja_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.102",

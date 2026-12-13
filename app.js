@@ -123,6 +123,7 @@ function obiekt(slug) {
         <h1>${esc(o.okreslenie)}</h1>
         <p class="opis__podtytul">${esc(o.czas)}</p>
         ${o.highpoly_bez_stolu ? `<p class="opis__stan">HighPoly po usunięciu stołu · ${liczba(o.highpoly_bez_stolu.trojkaty)} trójkątów. <a href="porownanie.html#${esc(o.slug)}">Porównaj z LowPoly</a> · <a href="${esc(o.highpoly_bez_stolu.spod)}">Zobacz spód HighPoly</a>.</p>` : ''}
+        ${o.highpoly_rekonstrukcja ? `<p class="opis__stan">HighPoly po ponownej rekonstrukcji · ${liczba(o.highpoly_rekonstrukcja.trojkaty)} trójkątów. <a href="porownanie.html#${esc(o.slug)}">Porównaj z LowPoly</a> · <a href="${esc(o.highpoly_rekonstrukcja.spod)}">Zobacz spód HighPoly</a>.</p>` : ''}
         ${o.uwaga_modelu ? `<p class="opis__stan">${esc(o.uwaga_modelu)}</p>` : ''}
         <table class="metryka"><tbody>
           ${pola.map(([k, v]) => `<tr><th scope="row">${k}</th><td>${esc(v)}</td></tr>`).join('')}

@@ -383,16 +383,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok od góry pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_93_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_93_highpoly_rekonstrukcja_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_93_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_93_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_93_highpoly_rekonstrukcja_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_93_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Zdobioną stronę odtworzono z fotografii. Kształt misy dopasowano do zachowanej krawędzi. Spód pochodzi z rekonstrukcji. Geometria uzupełnienia jest przybliżona."
+    "uwaga": "Zdobioną stronę odtworzono z fotografii. Kształt misy dopasowano do zachowanej krawędzi. Spód pochodzi z rekonstrukcji. Geometria uzupełnienia jest przybliżona.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_102",
