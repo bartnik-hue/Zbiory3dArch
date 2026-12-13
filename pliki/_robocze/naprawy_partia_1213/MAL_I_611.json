@@ -1,0 +1,16 @@
+{
+  "plik": "MAL_I_611_lowpoly_korekta_dna.glb",
+  "sha256": "b7bdb73a4ed9b6a736805b6d7e9c1f1463ee22761bc8786a93ed9c531d253db5",
+  "zrodlo": "_robocze/przebiegi/20261212_134016_407956/MAL_I_611/03_Model_Uzytkowy_LowPoly/MAL_I_611_lowpoly.glb",
+  "fotografia_dna": "_D1A9054.jpg",
+  "wymiary_mm": [
+    309.187,
+    265.556,
+    564.139
+  ],
+  "trojkaty": 252266,
+  "bajty": 18294504,
+  "uwaga": "Usunięto resztki obrotnicy pod obiektem. Spód odtworzono orientacyjnie z fotografii; obrys i dopasowanie tekstury wymagają oględzin.",
+  "lokalna_korekta": true,
+  "skala_korekty": null
+}

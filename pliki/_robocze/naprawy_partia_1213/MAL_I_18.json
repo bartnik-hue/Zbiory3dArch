@@ -1,0 +1,16 @@
+{
+  "plik": "MAL_I_18_lowpoly_korekta_dna.glb",
+  "sha256": "0965a54b531f48dd9fa9d7ee694b9a9bbd33664c20016d373739f90477218b4a",
+  "zrodlo": "_robocze/przebiegi/20261213_093533_642056/MAL_I_18/03_Model_Uzytkowy_LowPoly/MAL_I_18_lowpoly.glb",
+  "fotografia_dna": null,
+  "wymiary_mm": [
+    114.628,
+    114.222,
+    197.0
+  ],
+  "trojkaty": 277468,
+  "bajty": 16001740,
+  "uwaga": "Usunięto zdublowane fragmenty skanu spod stopy. Model przeskalowano jednolicie do wysokości 197 mm z karty. Spód zastąpiono neutralnym uzupełnieniem, ponieważ nie ma potwierdzonego zdjęcia spodu. Szerokość modelu wynosi 115 mm po zaokrągleniu. Porównanie ze zdjęciami z przymiarem nie potwierdziło średnicy 140 mm z karty; skala GLB pozostała bez zmian.",
+  "lokalna_korekta": true,
+  "skala_korekty": 1.2963684872674828
+}

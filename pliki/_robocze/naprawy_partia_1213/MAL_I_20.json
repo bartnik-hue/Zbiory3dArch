@@ -1,0 +1,15 @@
+{
+  "plik": "MAL_I_20_lowpoly_korekta_dna.glb",
+  "sha256": "617d715804ee6ce5c6fb41921357ada2a097415539002b766c98825156abab5c",
+  "zrodlo": "MAL_I_20/03_Model_Uzytkowy_LowPoly/MAL_I_20_lowpoly.glb",
+  "fotografia_dna": "_D1A2891.jpg",
+  "wymiary_mm": [
+    96.896,
+    97.251,
+    185.418
+  ],
+  "trojkaty": 280078,
+  "bajty": 15813180,
+  "uwaga": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+  "lokalna_korekta": true
+}

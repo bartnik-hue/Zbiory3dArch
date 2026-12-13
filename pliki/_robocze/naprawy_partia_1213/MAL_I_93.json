@@ -1,0 +1,16 @@
+{
+  "plik": "MAL_I_93_lowpoly_korekta_dna.glb",
+  "sha256": "80c61d23f6f98ec1556a51a10bdd52f0614e0d7e0c798ca2b62d040d6df67199",
+  "zrodlo": "_robocze/przebiegi/20261213_075001_903499/MAL_I_93/03_Model_Uzytkowy_LowPoly/MAL_I_93_lowpoly.glb",
+  "fotografia_dna": "_D1A7519.jpg",
+  "wymiary_mm": [
+    149.864,
+    150.318,
+    34.954
+  ],
+  "trojkaty": 178174,
+  "bajty": 13536472,
+  "uwaga": "Zdobioną stronę odtworzono z fotografii. Kształt misy dopasowano do zachowanej krawędzi. Spód pochodzi z rekonstrukcji. Geometria uzupełnienia jest przybliżona.",
+  "lokalna_korekta": true,
+  "zdobiona_strona": true
+}

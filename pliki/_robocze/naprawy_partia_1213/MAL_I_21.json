@@ -1,0 +1,15 @@
+{
+  "plik": "MAL_I_21_lowpoly_korekta_dna.glb",
+  "sha256": "7bf555b415a1b9b611a70f8a8883320f13728613ff129eafdb54afaace514faa",
+  "zrodlo": "MAL_I_21/03_Model_Uzytkowy_LowPoly/MAL_I_21_lowpoly.glb",
+  "fotografia_dna": "_D1A1615.jpg",
+  "wymiary_mm": [
+    114.512,
+    113.9,
+    175.053
+  ],
+  "trojkaty": 279968,
+  "bajty": 16830464,
+  "uwaga": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+  "lokalna_korekta": true
+}
