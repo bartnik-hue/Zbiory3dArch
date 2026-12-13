@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#2b6cb0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zbiory w trzech wymiarach — Archidiecezja Lubelska</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+<script src="dane/katalog.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead__inner">
+    <a class="masthead__home" href="#/">
+      <span class="masthead__kicker">Archidiecezja Lubelska · Kuria i Muzeum Diecezjalne w Lublinie</span>
+      <span class="masthead__title">Zbiory w trzech wymiarach</span>
+    </a>
+    <div class="masthead__prawa">
+      <nav class="masthead__nav" aria-label="Działy">
+        <a href="#/" data-nav="katalog">Katalog</a>
+        <a href="#/o-projekcie" data-nav="o-projekcie">O dokumentacji</a>
+      </nav>
+      <a class="masthead__powrot" href="https://archidiecezjalubelska.pl/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg><span>Strona archidiecezji</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="widok" tabindex="-1"></main>
+
+<footer class="stopka">
+  <div class="stopka__inner">
+    <div>
+      <p>Dokumentacja fotogrametryczna obiektów ze zbiorów Kurii Biskupiej i Muzeum Diecezjalnego w Lublinie.
+         Opisy obiektów według kart katalogowych. Jednostką modeli jest metr. Uwagi o wymiarach i kompletności podano przy obiektach.</p>
+      <p class="stopka__meta" id="stopka-meta"></p>
+    </div>
+    <a class="stopka__powrot" href="https://archidiecezjalubelska.pl/">archidiecezjalubelska.pl</a>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
