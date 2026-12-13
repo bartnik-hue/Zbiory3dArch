@@ -2079,13 +2079,13 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe przetarcia otoku talerzyka.",
    "miniatura": "miniatury/MAL_I_93.jpg",
-   "model": "pliki/robocze/naprawy_partia_1213/MAL_I_93_lowpoly_korekta_dna.glb",
+   "model": "pliki/robocze/korekta_I93_lowpoly/MAL_I_93_lowpoly_z_highpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
-     "wysokosc": 34.954,
-     "szerokosc": 149.864,
-     "glebokosc": 150.318
+     "szerokosc": 154.68,
+     "glebokosc": 155.32,
+     "wysokosc": 35.64
     },
     "skala": "Wysokość wg karty katalogowej: 35,0 mm; brak kadru z przymiarem na początku sesji Wymiary LowPoly zmierzono ponownie po korekcie podstawy.",
     "sprzet": "Canon EOS R5 C, EF100mm f/2.8L Macro IS USM; f/10, ISO 800",
@@ -2147,14 +2147,14 @@ window.KATALOG = {
      "zgodny": true
     },
     "glb": {
-     "trojkaty": 178174,
-     "mb": 13.54
+     "mb": 10.89,
+     "trojkaty": 279890
     },
     "odchylka": null,
     "obrazy": [
      {
-      "src": "pliki/robocze/naprawy_partia_1213/MAL_I_93_porownanie.jpg",
-      "opis": "Porównanie podstawy przed i po korekcie"
+      "src": "pliki/robocze/korekta_I93_lowpoly/MAL_I_93_porownanie_lowpoly.jpg",
+      "opis": "HighPoly z ponownej rekonstrukcji, poprzedni i nowy LowPoly"
      },
      {
       "src": "pliki/robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_93_xyz.png",
@@ -2171,10 +2171,10 @@ window.KATALOG = {
      "srednica_mm": null,
      "zdobiona_strona": true,
      "otwor_otwarty": false,
-     "metadane": "pliki/robocze/naprawy_partia_1213/MAL_I_93.json"
+     "metadane": "pliki/robocze/korekta_I93_lowpoly/MAL_I_93_z_highpoly.json"
     }
    },
-   "uwaga_modelu": "Zdobioną stronę odtworzono z fotografii. Kształt misy dopasowano do zachowanej krawędzi. Spód pochodzi z rekonstrukcji. Geometria uzupełnienia jest przybliżona.",
+   "uwaga_modelu": "LowPoly uproszczono z ponownej rekonstrukcji HighPoly (13,1 mln trójkątów, 273 zdjęcia). Dekoracja wnętrza, rant i spód z etykietą pochodzą ze skanu. Skalę ustalono według średnicy z karty katalogowej (Ø 15,5 cm).",
    "wersja_robocza": true,
    "highpoly_rekonstrukcja": {
     "trojkaty": 13104072,

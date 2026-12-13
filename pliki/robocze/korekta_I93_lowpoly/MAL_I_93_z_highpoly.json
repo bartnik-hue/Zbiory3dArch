@@ -1,0 +1,19 @@
+{
+  "plik": "MAL_I_93_lowpoly_z_highpoly.glb",
+  "zrodlo": "_robocze/MAL_I_93/rekonstrukcja_gory/MAL_I_93_polaczony_highpoly.obj",
+  "poprzedni_lowpoly": "_robocze/naprawy_partia_1213/MAL_I_93_lowpoly_korekta_dna.glb",
+  "sha256": "a039c4304f193e9876b0726d2f601b3b4fcb00381d805ac31d255bdaeba7e49e",
+  "trojkaty": 279890,
+  "bajty": 10894092,
+  "wymiary_mm": [
+    154.68,
+    155.32,
+    35.64
+  ],
+  "trojkaty_highpoly": 13104072,
+  "skala_do_karty": 1.0424,
+  "skala_opis": "średnica 155 mm wg karty (Ø 15,5 cm); wysokość z modelu",
+  "ustawienie": "macierz orientacja_podgladu z rekonstrukcja_gory/kontrola_polaczony.json, dno na Z = 0, środek na osi",
+  "tekstura": "BaseColor 4096² przeniesiona z tekstury HighPoly 8192² (najbliższe wierzchołki HighPoly o zgodnej normalnej)",
+  "uwaga": "LowPoly uproszczono z ponownej rekonstrukcji HighPoly (13,1 mln trójkątów, 273 zdjęcia). Dekoracja wnętrza, rant i spód z etykietą pochodzą ze skanu. Skalę ustalono według średnicy z karty katalogowej (Ø 15,5 cm)."
+}

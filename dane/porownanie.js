@@ -384,15 +384,15 @@ window.POROWNANIE = [
       {
         "nazwa": "Widok od góry pod kątem",
         "highpoly": "porownanie-rendery/MAL_I_93_highpoly_rekonstrukcja_1.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_93_lowpoly_1.jpg"
+        "lowpoly": "porownanie-rendery/MAL_I_93_lowpoly_z_highpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
         "highpoly": "porownanie-rendery/MAL_I_93_highpoly_rekonstrukcja_2.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_93_lowpoly_2.jpg"
+        "lowpoly": "porownanie-rendery/MAL_I_93_lowpoly_z_highpoly_2.jpg"
       }
     ],
-    "uwaga": "Zdobioną stronę odtworzono z fotografii. Kształt misy dopasowano do zachowanej krawędzi. Spód pochodzi z rekonstrukcji. Geometria uzupełnienia jest przybliżona.",
+    "uwaga": "LowPoly uproszczono z ponownej rekonstrukcji HighPoly (13,1 mln trójkątów, 273 zdjęcia). Dekoracja wnętrza, rant i spód z etykietą pochodzą ze skanu. Skalę ustalono według średnicy z karty katalogowej (Ø 15,5 cm).",
     "korektaHighPoly": true
   },
   {
