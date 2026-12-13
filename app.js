@@ -86,7 +86,6 @@ function katalog() {
         <a class="karta" href="#/obiekt/${o.slug}">
           <div class="karta__obraz">
             ${o.miniatura ? `<img src="${esc(o.miniatura)}" alt="${esc(o.okreslenie)}" loading="lazy">` : ''}
-            <span class="karta__znak ${o.model ? '' : 'karta__znak--brak'}">${o.wersja_robocza ? 'Model roboczy' : o.model ? 'Model 3D' : 'W opracowaniu'}</span>
           </div>
           <div class="karta__syg">${esc(o.sygnatura)}</div>
           <div class="karta__tytul">${esc(o.okreslenie)}</div>
