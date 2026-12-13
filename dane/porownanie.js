@@ -538,15 +538,15 @@ window.POROWNANIE = [
       {
         "nazwa": "Widok pod kątem",
         "highpoly": "porownanie-rendery/MAL_I_178_highpoly_bez_stolu_1.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_1.jpg"
+        "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_1.jpg?v=ubytek-r2"
       },
       {
         "nazwa": "Spód",
         "highpoly": "porownanie-rendery/MAL_I_178_highpoly_bez_stolu_2.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_2.jpg"
+        "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_2.jpg?v=ubytek-r2"
       }
     ],
-    "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości skanu. Otwór pozostaje bez dna. Dolną krawędź i widoczną część wnętrza odtworzono w przybliżeniu według zdjęć.",
+    "uwaga": "LowPoly uproszczono z oczyszczonego HighPoly. Dolna krawędź zachowuje oryginalny ubytek z przodu i otwarty spód.",
     "korektaHighPoly": true
   },
   {

@@ -3032,13 +3032,13 @@ window.KATALOG = {
    "historia": null,
    "stan": "Brak dłoni u Matki Boskiej.",
    "miniatura": "miniatury/MAL_I_178.jpg",
-   "model": "pliki/robocze/korekta_178_23/MAL_I_178_lowpoly_korekta_dna.glb",
+   "model": "pliki/robocze/korekta_178_23/MAL_I_178_lowpoly_z_highpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
-     "wysokosc": 402.762,
-     "szerokosc": 145.971,
-     "glebokosc": 122.119
+     "szerokosc": 153.73199462890625,
+     "glebokosc": 129.3040008544922,
+     "wysokosc": 413.0480041503906
     },
     "skala": "Wysokość wg karty katalogowej: 430,0 mm; przymiar na _D1A9310.jpg: 24,1545 px/mm (kontrola) Wymiary LowPoly zmierzono ponownie po korekcie podstawy.",
     "sprzet": "Canon EOS R5 C, EF100mm f/2.8L Macro IS USM; f/11, ISO 800",
@@ -3100,14 +3100,14 @@ window.KATALOG = {
      "zgodny": true
     },
     "glb": {
-     "trojkaty": 272802,
-     "mb": 15.28
+     "mb": 38.43,
+     "trojkaty": 344771
     },
     "odchylka": null,
     "obrazy": [
      {
-      "src": "pliki/robocze/korekta_178_23/MAL_I_178_porownanie.jpg",
-      "opis": "Porównanie podstawy przed i po korekcie"
+      "src": "pliki/robocze/korekta_178_23/MAL_I_178_porownanie_ubytku.jpg",
+      "opis": "Oryginalny ubytek z przodu na zdjęciu i w LowPoly"
      },
      {
       "src": "pliki/robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_178_xyz.png",
@@ -3121,13 +3121,12 @@ window.KATALOG = {
     },
     "korekta": {
      "zdjecie": "_D1A9549.jpg",
-     "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": true,
-     "metadane": "pliki/robocze/korekta_178_23/MAL_I_178.json"
+     "metadane": "pliki/robocze/korekta_178_23/MAL_I_178_z_highpoly.json"
     }
    },
-   "uwaga_modelu": "Figurę ustawiono pionowo i usunięto pozostałości skanu. Otwór pozostaje bez dna. Dolną krawędź i widoczną część wnętrza odtworzono w przybliżeniu według zdjęć.",
+   "uwaga_modelu": "LowPoly uproszczono z oczyszczonego HighPoly. Dolna krawędź zachowuje oryginalny ubytek z przodu i otwarty spód.",
    "wersja_robocza": true,
    "highpoly_bez_stolu": {
     "trojkaty": 18753021,

@@ -1,0 +1,15 @@
+{
+  "plik": "MAL_I_178_lowpoly_z_highpoly.glb",
+  "zrodlo": "_robocze/highpoly_bez_stolu/MAL_I_178/HighPoly/MAL_I_178_highpoly_bez_stolu.obj",
+  "poprzedni_lowpoly": "MAL_I_178_lowpoly_korekta_dna.glb",
+  "sha256": "a9bd5c07f0235379ca5a7fccaaa53cd733c065f5861d1e3111231ecb514f43db",
+  "trojkaty": 344771,
+  "bajty": 38426040,
+  "wymiary_mm": [
+    153.73199462890625,
+    129.3040008544922,
+    413.0480041503906
+  ],
+  "otwor_otwarty": true,
+  "uwaga": "LowPoly uproszczono z oczyszczonego HighPoly. Dolna krawędź zachowuje oryginalny ubytek z przodu i otwarty spód."
+}
