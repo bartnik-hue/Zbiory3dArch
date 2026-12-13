@@ -26,16 +26,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_16_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_16_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_16_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_16_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_16_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_16_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Oczyszczono dolną krawędź i zachowano wklęsłą podstawę. Profil wnęki i jej głębokość są przybliżone na podstawie zdjęcia."
+    "uwaga": "Oczyszczono dolną krawędź i zachowano wklęsłą podstawę. Profil wnęki i jej głębokość są przybliżone na podstawie zdjęcia.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_17",
@@ -64,16 +65,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_18_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_18_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_18_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_18_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_18_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_18_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Usunięto zdublowane fragmenty skanu spod stopy. Model przeskalowano jednolicie do wysokości 197 mm z karty. Spód zastąpiono neutralnym uzupełnieniem, ponieważ nie ma potwierdzonego zdjęcia spodu. Szerokość modelu wynosi 115 mm po zaokrągleniu. Porównanie ze zdjęciami z przymiarem nie potwierdziło średnicy 140 mm z karty; skala GLB pozostała bez zmian."
+    "uwaga": "Usunięto zdublowane fragmenty skanu spod stopy. Model przeskalowano jednolicie do wysokości 197 mm z karty. Spód zastąpiono neutralnym uzupełnieniem, ponieważ nie ma potwierdzonego zdjęcia spodu. Szerokość modelu wynosi 115 mm po zaokrągleniu. Porównanie ze zdjęciami z przymiarem nie potwierdziło średnicy 140 mm z karty; skala GLB pozostała bez zmian.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_19",
@@ -83,16 +85,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_19_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_19_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_19_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_19_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_19_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_19_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Usunięto pozostałości obrotnicy przy stopie. Płaskie dno uzupełniono z fotografii obiektu, wraz z etykietą. Dopasowanie jest przybliżone."
+    "uwaga": "Usunięto pozostałości obrotnicy przy stopie. Płaskie dno uzupełniono z fotografii obiektu, wraz z etykietą. Dopasowanie jest przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_20",
@@ -102,16 +105,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_20_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_20_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_20_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_20_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_20_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_20_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone."
+    "uwaga": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_21",
@@ -121,16 +125,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_21_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_21_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_21_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_21_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_21_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_21_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone."
+    "uwaga": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_22",
@@ -140,16 +145,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_22_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_22_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_22_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_22_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_22_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_22_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Dno dodano na podstawie pojedynczego zdjęcia. Dolną krawędź wyrównano do okręgu. Kształt i obrót dna są przybliżone."
+    "uwaga": "Dno dodano na podstawie pojedynczego zdjęcia. Dolną krawędź wyrównano do okręgu. Kształt i obrót dna są przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_23",
@@ -159,16 +165,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_23_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_23_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_23_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_23_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_23_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_23_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Dno uzupełnione z pojedynczego zdjęcia. Styk z zachowaną stopą wyrównano i dopasowano kolorystycznie. Geometria uzupełnienia jest przybliżona."
+    "uwaga": "Dno uzupełnione z pojedynczego zdjęcia. Styk z zachowaną stopą wyrównano i dopasowano kolorystycznie. Geometria uzupełnienia jest przybliżona.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_24",
@@ -178,16 +185,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_24_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_24_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_24_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_24_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_24_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_24_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Ustawiono pionowo i usunięto pozostałości obrotnicy. Zachowano pierścieniową stopę; wklęsłość dna i dopasowanie fotografii są przybliżone."
+    "uwaga": "Ustawiono pionowo i usunięto pozostałości obrotnicy. Zachowano pierścieniową stopę; wklęsłość dna i dopasowanie fotografii są przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_25",
@@ -235,16 +243,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_31_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_31_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_31_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_31_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_31_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_31_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone."
+    "uwaga": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_32",
@@ -254,16 +263,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_32_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_32_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_32_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_32_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_32_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_32_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Usunięto resztki obrotnicy przy podstawie i zachowano napisy na cokole. Dopasowanie fotografii spodu jest przybliżone."
+    "uwaga": "Usunięto resztki obrotnicy przy podstawie i zachowano napisy na cokole. Dopasowanie fotografii spodu jest przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_33",
@@ -273,16 +283,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_33_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_33_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_33_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_33_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_33_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_33_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Ubytek pod lewą stopą wypełniono przybliżoną powierzchnią. Tekstura spodu pochodzi z jednego zdjęcia."
+    "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Ubytek pod lewą stopą wypełniono przybliżoną powierzchnią. Tekstura spodu pochodzi z jednego zdjęcia.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_36",
@@ -292,16 +303,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_36_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_36_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_36_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_36_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_36_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_36_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Domknięcie podstawy jest przybliżone i otrzymało teksturę z jednego zdjęcia."
+    "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Domknięcie podstawy jest przybliżone i otrzymało teksturę z jednego zdjęcia.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_44",
@@ -311,16 +323,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_44_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_44_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_44_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_44_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_44_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_44_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone."
+    "uwaga": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_47",
@@ -330,16 +343,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_47_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_47_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_47_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_47_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Uzupełniono otwór w bocznej części prawej tylnej nóżki. Uzupełnienie oparto na krawędzi zachowanej siatki i zdjęciach; kształt i kolor w miejscu ubytku są przybliżone. Zachowano dekorację i sygnaturę na brzuchu."
+    "uwaga": "Uzupełniono otwór w bocznej części prawej tylnej nóżki. Uzupełnienie oparto na krawędzi zachowanej siatki i zdjęciach; kształt i kolor w miejscu ubytku są przybliżone. Zachowano dekorację i sygnaturę na brzuchu.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_48",
@@ -349,16 +363,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_48_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_48_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_48_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_48_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_48_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_48_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Obrócono i ustawiono obiekt na czterech nóżkach. Usunięto fragmenty obrotnicy; powierzchnie podparcia nóżek domknięto orientacyjnie według zdjęć."
+    "uwaga": "Obrócono i ustawiono obiekt na czterech nóżkach. Usunięto fragmenty obrotnicy; powierzchnie podparcia nóżek domknięto orientacyjnie według zdjęć.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_93",
@@ -501,16 +516,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_133_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_133_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_133_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_133_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_133_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_133_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone."
+    "uwaga": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_178",
@@ -520,16 +536,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_178_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_178_highpoly_bez_stolu_1.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_178_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_178_highpoly_bez_stolu_2.jpg",
         "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości skanu. Otwór pozostaje bez dna. Dolną krawędź i widoczną część wnętrza odtworzono w przybliżeniu według zdjęć."
+    "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości skanu. Otwór pozostaje bez dna. Dolną krawędź i widoczną część wnętrza odtworzono w przybliżeniu według zdjęć.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_292",

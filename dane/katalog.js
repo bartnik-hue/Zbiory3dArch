@@ -233,7 +233,11 @@ window.KATALOG = {
     }
    },
    "wersja_robocza": true,
-   "uwaga_modelu": "Oczyszczono dolną krawędź i zachowano wklęsłą podstawę. Profil wnęki i jej głębokość są przybliżone na podstawie zdjęcia."
+   "uwaga_modelu": "Oczyszczono dolną krawędź i zachowano wklęsłą podstawę. Profil wnęki i jej głębokość są przybliżone na podstawie zdjęcia.",
+   "highpoly_bez_stolu": {
+    "trojkaty": 10960836,
+    "spod": "porownanie-rendery/MAL_I_16_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.17",
@@ -467,7 +471,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Usunięto zdublowane fragmenty skanu spod stopy. Model przeskalowano jednolicie do wysokości 197 mm z karty. Spód zastąpiono neutralnym uzupełnieniem, ponieważ nie ma potwierdzonego zdjęcia spodu. Szerokość modelu wynosi 115 mm po zaokrągleniu. Porównanie ze zdjęciami z przymiarem nie potwierdziło średnicy 140 mm z karty; skala GLB pozostała bez zmian.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 11485011,
+    "spod": "porownanie-rendery/MAL_I_18_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.19",
@@ -582,7 +590,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Usunięto pozostałości obrotnicy przy stopie. Płaskie dno uzupełniono z fotografii obiektu, wraz z etykietą. Dopasowanie jest przybliżone.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 5843805,
+    "spod": "porownanie-rendery/MAL_I_19_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.20",
@@ -628,7 +640,11 @@ window.KATALOG = {
     ]
    },
    "wersja_robocza": true,
-   "uwaga_modelu": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone."
+   "uwaga_modelu": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+   "highpoly_bez_stolu": {
+    "trojkaty": 6043525,
+    "spod": "porownanie-rendery/MAL_I_20_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.21",
@@ -674,7 +690,11 @@ window.KATALOG = {
     ]
    },
    "wersja_robocza": true,
-   "uwaga_modelu": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone."
+   "uwaga_modelu": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+   "highpoly_bez_stolu": {
+    "trojkaty": 5081919,
+    "spod": "porownanie-rendery/MAL_I_21_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.22",
@@ -720,7 +740,11 @@ window.KATALOG = {
     ]
    },
    "wersja_robocza": true,
-   "uwaga_modelu": "Dno dodano na podstawie pojedynczego zdjęcia. Dolną krawędź wyrównano do okręgu. Kształt i obrót dna są przybliżone."
+   "uwaga_modelu": "Dno dodano na podstawie pojedynczego zdjęcia. Dolną krawędź wyrównano do okręgu. Kształt i obrót dna są przybliżone.",
+   "highpoly_bez_stolu": {
+    "trojkaty": 4402845,
+    "spod": "porownanie-rendery/MAL_I_22_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.23",
@@ -835,7 +859,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Dno uzupełnione z pojedynczego zdjęcia. Styk z zachowaną stopą wyrównano i dopasowano kolorystycznie. Geometria uzupełnienia jest przybliżona.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 11347616,
+    "spod": "porownanie-rendery/MAL_I_23_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.24",
@@ -950,7 +978,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Ustawiono pionowo i usunięto pozostałości obrotnicy. Zachowano pierścieniową stopę; wklęsłość dna i dopasowanie fotografii są przybliżone.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 10800991,
+    "spod": "porownanie-rendery/MAL_I_24_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.25",
@@ -1306,7 +1338,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 13579475,
+    "spod": "porownanie-rendery/MAL_I_31_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.32",
@@ -1421,7 +1457,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Usunięto resztki obrotnicy przy podstawie i zachowano napisy na cokole. Dopasowanie fotografii spodu jest przybliżone.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 11318242,
+    "spod": "porownanie-rendery/MAL_I_32_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.33",
@@ -1536,7 +1576,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Ubytek pod lewą stopą wypełniono przybliżoną powierzchnią. Tekstura spodu pochodzi z jednego zdjęcia.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 17822702,
+    "spod": "porownanie-rendery/MAL_I_33_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.36",
@@ -1651,7 +1695,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Domknięcie podstawy jest przybliżone i otrzymało teksturę z jednego zdjęcia.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 11173717,
+    "spod": "porownanie-rendery/MAL_I_36_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.44",
@@ -1766,7 +1814,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 10813644,
+    "spod": "porownanie-rendery/MAL_I_44_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.47",
@@ -1881,7 +1933,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Uzupełniono otwór w bocznej części prawej tylnej nóżki. Uzupełnienie oparto na krawędzi zachowanej siatki i zdjęciach; kształt i kolor w miejscu ubytku są przybliżone. Zachowano dekorację i sygnaturę na brzuchu.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 12499735,
+    "spod": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.48",
@@ -1996,7 +2052,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Obrócono i ustawiono obiekt na czterech nóżkach. Usunięto fragmenty obrotnicy; powierzchnie podparcia nóżek domknięto orientacyjnie według zdjęć.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 14959324,
+    "spod": "porownanie-rendery/MAL_I_48_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.93",
@@ -2941,7 +3001,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 10108549,
+    "spod": "porownanie-rendery/MAL_I_133_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.178",
@@ -3056,7 +3120,11 @@ window.KATALOG = {
     }
    },
    "uwaga_modelu": "Figurę ustawiono pionowo i usunięto pozostałości skanu. Otwór pozostaje bez dna. Dolną krawędź i widoczną część wnętrza odtworzono w przybliżeniu według zdjęć.",
-   "wersja_robocza": true
+   "wersja_robocza": true,
+   "highpoly_bez_stolu": {
+    "trojkaty": 18753021,
+    "spod": "porownanie-rendery/MAL_I_178_highpoly_bez_stolu_2.jpg"
+   }
   },
   {
    "sygnatura": "MAL I.292",
