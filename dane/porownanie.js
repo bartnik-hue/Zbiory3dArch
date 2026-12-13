@@ -538,12 +538,12 @@ window.POROWNANIE = [
       {
         "nazwa": "Widok pod kątem",
         "highpoly": "porownanie-rendery/MAL_I_178_highpoly_bez_stolu_1.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_1.jpg?v=ubytek-r2"
+        "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_dno_1.jpg"
       },
       {
         "nazwa": "Spód",
         "highpoly": "porownanie-rendery/MAL_I_178_highpoly_bez_stolu_2.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_2.jpg?v=ubytek-r2"
+        "lowpoly": "porownanie-rendery/MAL_I_178_lowpoly_dno_2.jpg"
       }
     ],
     "uwaga": "LowPoly uproszczono z oczyszczonego HighPoly. Dolna krawędź zachowuje oryginalny ubytek z przodu i otwarty spód.",

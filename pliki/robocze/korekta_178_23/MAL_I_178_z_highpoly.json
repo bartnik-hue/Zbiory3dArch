@@ -2,14 +2,30 @@
   "plik": "MAL_I_178_lowpoly_z_highpoly.glb",
   "zrodlo": "_robocze/highpoly_bez_stolu/MAL_I_178/HighPoly/MAL_I_178_highpoly_bez_stolu.obj",
   "poprzedni_lowpoly": "MAL_I_178_lowpoly_korekta_dna.glb",
-  "sha256": "a9bd5c07f0235379ca5a7fccaaa53cd733c065f5861d1e3111231ecb514f43db",
-  "trojkaty": 344771,
-  "bajty": 38426040,
+  "sha256": "8a97a5e0ab0d5b5da475552dc49192127488baec627e139dec606500f00a22ca",
+  "trojkaty": 355524,
+  "bajty": 13110880,
   "wymiary_mm": [
-    153.73199462890625,
-    129.3040008544922,
-    413.0480041503906
+    151.99000549316406,
+    127.16000366210938,
+    413.04998779296875
   ],
   "otwor_otwarty": true,
-  "uwaga": "LowPoly uproszczono z oczyszczonego HighPoly. Dolna krawędź zachowuje oryginalny ubytek z przodu i otwarty spód."
+  "uwaga": "LowPoly uproszczono z oczyszczonego HighPoly. Usunięto resztki blatu i ciemne odłamki skanu. Dolna krawędź leży na płaszczyźnie styku z blatem; zachowano oryginalny ubytek z przodu. Grubą ściankę od spodu (ok. 11 mm) i głęboki otwór odtworzono według zdjęcia _D1A9549 – wnętrze powyżej skanu jest przybliżone.",
+  "korekta_podstawy": {
+    "data": "2026-12-13",
+    "skrypt": "popraw_podstawe_I178.py",
+    "raport": "I178_podstawa_raport.json",
+    "kopia_przed": "MAL_I_178_lowpoly_z_highpoly_przed_podstawa.glb"
+  },
+  "fotografia_dna": "_D1A9549.jpg",
+  "korekta_spodu": {
+    "data": "2026-12-13",
+    "skrypt": "dno_otwor_I178.py",
+    "raport": "I178_dno_raport.json",
+    "kopia_przed": "MAL_I_178_lowpoly_z_highpoly_przed_dnem.glb",
+    "grubosc_scianki_czolo_mm": 11.0,
+    "glebokosc_wnetrza_mm": 160,
+    "tekstura": "_D1A9549.jpg (wycinek 2048 px, rzut z perspektywą, D = 700 mm, lustro X)"
+  }
 }

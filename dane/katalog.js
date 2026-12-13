@@ -17,7 +17,7 @@ window.KATALOG = {
    "opis": "Świecznik trójramienny na okrągłej profilowanej, stożkowatej stopie. Proporcje przysadziste, ramiona krępe. Poniżej nasadek ramiona połączone poziomą belką. Dekoracja dwustronna. Cała powierzchnia świecznika gęsto dekorowana motywami roślinnymi. Awers i rewers zdobiony motywem liścia i fali w formie cylindrycznej, środkowe ramię drobnymi brązowo-zielonymi listkami. Na awersie kolory: żółty, zielony, brązowy, niebieski, na rewersie bez niebieskiego. Stopa zdobiona geometrycznie: brązowe kropki, żółto-niebieska litera „V” i zakratkowany ukośnie zielony okrąg. Trzon zdobiony ornamentem roślinnym brązowo-żółta fala i zielony listek, nasadki obrysowane u góry brązowym zygzakiem, poniżej zdobione małą roślinną falą, boki ramion zdobione zielonymi i brązowymi listkami i kwiatkami żółto-niebieskimi. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na stopie wyryte cyrylicą: „KITOK” patrz zdjęcie. Na stopie naklejona żółta taśma z napisanym nr 7.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
-   "miniatura": "miniatury/MAL_I_7.jpg",
+   "miniatura": "miniatury/MAL_I_7.png",
    "model": "pliki/MAL_I_7/03_Model_Uzytkowy_LowPoly/MAL_I_7_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-11",
@@ -136,7 +136,7 @@ window.KATALOG = {
    "opis": "Na wysokiej stożkowatej stopie zwężanej ku górze mały brzusiec, u góry uszy w esowatym kształcie, szyja cylindryczna rozchylona u góry. Na stopie ornament geometryczny w kształcie malowanych trójkątów kratkowanych ukośnie, ponad nimi stylizowane rozetki przeplatane listkami. Brzusiec zdobiony ornamentem roślinnym motywem skierowanych ku dołowi kwiatów tulipanów i rozetek z gałązkami i listkami. Szyja zdobiona geometrycznie z szerokim pasem białej niezdobionej powierzchni. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na stopie żółta taśma z napisanym numerem 16.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe uszczerbki szkliwa na uszach.",
-   "miniatura": "miniatury/MAL_I_16.jpg",
+   "miniatura": "miniatury/MAL_I_16.png",
    "model": "pliki/robocze/naprawy_partia_1213/MAL_I_16_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-11",
@@ -255,7 +255,7 @@ window.KATALOG = {
    "opis": "Na wąskiej stopie wydatny brzusiec, zwężona szyja, wylew w kształcie dziubka. Brzusiec zdobiony ornamentem geometrycznym w kształcie trójkątów z kropkami z zakratkowanym ukośnie środkiem. Poniżej ornament pętelkowy zielono-żółto-brązowy, kratkowany ukośnie. Na szyi ornament w kształcie kratkowanych ukośnie półkoli z palmetą z niebieską kropką w środku. Ucho umocowane w połowie brzucha, u góry przy szyi. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na stopie wyryte „Cwiłyk”. Na stopie naklejona żółta taśma z napisanym nr 17.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dobry. Liczne odpryski szkliwa.",
-   "miniatura": "miniatury/MAL_I_17.jpg",
+   "miniatura": "miniatury/MAL_I_17.png",
    "model": "pliki/MAL_I_17/03_Model_Uzytkowy_LowPoly/MAL_I_17_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -374,7 +374,7 @@ window.KATALOG = {
    "opis": "Na okrągłej wysokiej stopie górą rozszerzony gruszkowaty brzusiec, szyja i kołnierz krótkie. Stopa dekorowana geometrycznie ornamentem półkolistym żółtym z brązowym środkiem i kreskowaną pionowo zieloną falą, powyżej pas niebieskich kropek. W najszerszej części brzucha szeroki pas ornamentu w kształcie rombów okolonych symetrycznie zielonymi kratkowanymi zygzakami i niebieskimi falami z naprzemiennie umieszczonymi brązowymi kropkami. U dołu brzuch zdobiony brązowym pasem w kształcie zygzaka. Przy biało-żółtej szyi zygzak. Kołnierz biały zdobiony dwoma cienko rytymi obręczami. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na dno naklejona żółta taśma z napisanym nr 18.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dobry +. Liczne odpryski szkliwa na stopie.",
-   "miniatura": "miniatury/MAL_I_18.jpg",
+   "miniatura": "miniatury/MAL_I_18.png",
    "model": "pliki/robocze/naprawy_partia_1213/MAL_I_18_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -493,7 +493,7 @@ window.KATALOG = {
    "opis": "Na okrągłej niskiej stopie gruszkowaty przy szyi zwężony brzuch wazonu. Króciutka szyja przechodzi w cylindryczny niewysoki kołnierz na górze lekko zwężony. Brzuch biały z ornamentem składającym się z rombów z motywem kwiatów przeplatanych dwustronnie zielonymi kreskowanymi pionowo półkolami i żółtymi trójkątami. U góry przy szyi ornament geometryczny składający się z zakratkowanych ukośnie trójkątów przeplatanych stylizowanym, geometrycznie ujętym płatkiem kwiatu. Kołnierz zdobiony motywem białych liści i zielonych trójkątów. Na stopie wąski ornament geometryczny składający się z półkoli i odwróconej litery „V”. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie na stopie ryte inicjały „T N” oraz naklejona żółta taśma z nr 19.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dobry +. Liczne drobne ubytki szkliwa na całej powierzchni wazonu.",
-   "miniatura": "miniatury/MAL_I_19.jpg",
+   "miniatura": "miniatury/MAL_I_19.png",
    "model": "pliki/robocze/korekta_partia_1257/MAL_I_19_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -612,7 +612,7 @@ window.KATALOG = {
    "opis": "Na okrągłej niskiej stopie gruszkowaty górą zwężony brzusiec z rozchylonym kołnierzem. Stopa dekorowana geometrycznie ornamentem w kształcie wydłużonych trójkątów oraz kreskowana pionowo. Brzusiec zdobiony szerokim pasem ornamentu w kształcie ostrego wydłużonego zygzaka wypełnionego drobnymi elementami dekoracyjnymi tj. kropkami, paskami, falami, kwiatkami tworzącymi kształt trójkątów. U góry przy kołnierzu brązowy pas ornamentu z białymi kropkami, wyżej na kołnierzu pas ornamentu półkolistego. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Sposób zdobienia wazonu pozwala przypuszczać, że autorem jest Jan Broszkiewicz, Kuty. Na dno naklejona żółta taśma z napisanym nr 20.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe odpryski szkliwa na stopie i na wylewie wazonu.",
-   "miniatura": "miniatury/MAL_I_20.jpg",
+   "miniatura": "miniatury/MAL_I_20.png",
    "model": "pliki/robocze/naprawy_partia_1213/MAL_I_20_lowpoly_korekta_dna.glb",
    "pomiary": {
     "wymiary_model_mm": {
@@ -662,7 +662,7 @@ window.KATALOG = {
    "opis": "Na szerokiej i wysokiej okrągłej stopie pękaty, gruszkowaty brzuch wazonu zwężony przy krótkiej szyi. U góry szeroki kołnierz. Stopa dekorowana geometrycznie ornamentem półokrągłym żółtym z brązowymi łezkami, kropkowym, i z zieloną kreskowaną pionowo falą z małymi trójkątami. Brzusiec dekorowany szerokim pasem ornamentu w formie dużych rombów przedzielonych ukośnymi żółtymi liniami na 4 mniejsze romby, otoczonych żółtym szerokim zygzakiem z zielonymi kreskowanymi pionowo półkolami. Dodatkowo u góry i u dołu pas brązowych obrysowanych kropek na przemian z kreskami w kształcie odwróconej litery „V”. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie stopy biała naklejka z napisem niebieskim długopisem „najstar.?/Koszak/p.XXw./Kossów-Kuty”. Na żółtej taśmie napisany numer 21.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dostateczny+. Powierzchnia porowata sprawia wrażenie brudnej, pory szkliwa szare. Wylew uszczerbiony na szer. 3 cm, ubytek szkliwa na stopie.",
-   "miniatura": "miniatury/MAL_I_21.jpg",
+   "miniatura": "miniatury/MAL_I_21.png",
    "model": "pliki/robocze/naprawy_partia_1213/MAL_I_21_lowpoly_korekta_dna.glb",
    "pomiary": {
     "wymiary_model_mm": {
@@ -712,7 +712,7 @@ window.KATALOG = {
    "opis": "Na okrągłej niskiej stopie, gruszkowaty górą rozszerzany brzusiec. Stopa dekorowana ornamentem w kształcie różnej wielkości kropek w 3 pasach oraz ozdobnym zygzakiem. W części centralnej brzuch zdobiony wąskim ornamentem w kształcie żółto-brązowej fali z zielonym półokrągłym rytem przy brzegach. Pomiędzy falami żółty trójkąt zakończony trójlistnie. Wylew dekorowany brązowym wąskim zygzakiem. Wazon dekorowany skromnie. Duże białe płaszczyzny tła. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na stopie wyryte: „J. Broszkiewicz, Kuty”. Napis czarnym ołówkiem „F4” i „4”, naklejona żółta taśma z nr 22.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe odpryski szkliwa na stopie.",
-   "miniatura": "miniatury/MAL_I_22.jpg",
+   "miniatura": "miniatury/MAL_I_22.png",
    "model": "pliki/robocze/korekta_dna_22_23/MAL_I_22_lowpoly_korekta_rantu.glb",
    "pomiary": {
     "wymiary_model_mm": {
@@ -766,7 +766,7 @@ window.KATALOG = {
    "opis": "Wazon na stopie zdobionej ornamentem geometrycznym trójkątnym z falą i brązową kropką. Gruszkowaty zwężony u dołu brzusiec zdobiony w dwóch rzędach motywem okrągłej rozetki, czterokrotnie powtórzonej, ze stylizowanymi liśćmi i kwiatkami. U góry przy wylewie 3 rzędy ornamentu geometrycznego: w formie fali, kresek i trójkątów: Kolory: zielony, żółty, brązowy, tło kremowe. Malatura spływa po naczyniu, nie jest trafiona idealnie w kontury rytych ornamentów. Na stopie wyryte cyrylicą nazwisko autora „Raszibjuk”, naklejona żółta taśma z nr 23.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dobry+ . Stopa przybrudzona",
-   "miniatura": "miniatury/MAL_I_23.jpg",
+   "miniatura": "miniatury/MAL_I_23.png",
    "model": "pliki/robocze/korekta_178_23/MAL_I_23_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -885,7 +885,7 @@ window.KATALOG = {
    "opis": "Kubeczek na malutkiej kryzie z wypukłym brzuchem, w części środkowej zdobiony ornamentem w kształcie rombów z wpisaną w środek ozdobną rozetką z małym kwiatkiem. Na wierzchołkach rombów niebieskie listki. Pomiędzy rombami geometryczny ornament składający się z półkoli i kresek w formie stylizowanego trójdzielnego płatka kwiatu. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na dno naklejona żółta taśma z nr 24. Na brzegu kubeczka odcisk rylca.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe przetarcia szkliwa na brzegu kubeczka,",
-   "miniatura": "miniatury/MAL_I_24.jpg",
+   "miniatura": "miniatury/MAL_I_24.png",
    "model": "pliki/robocze/korekta_partia_1257/MAL_I_24_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -1004,7 +1004,7 @@ window.KATALOG = {
    "opis": "Brzusiec w części środkowej spłaszczony zdobiony ornamentem geometrycznym składającym się z kwadratów ukośnie dzielonych na 4 trójkąty z kwiatkiem w środku. Pod spodem ornament biegnąca fala, przy szyi pas ornamentu półokrągłego z małymi trójkątami i rombami z niebieską kropką. Dekoracja wykonana bardzo starannie. Stopa i dół brzucha zdobione geometrycznie brązowym zygzakiem i zielonymi wysokimi trójkątami z niebieską pętelką pomiędzy. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na dno naklejona żółta taśma z nr 25.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry -. Odpryski szkliwa na skraju stopy.",
-   "miniatura": "miniatury/MAL_I_25.jpg",
+   "miniatura": "miniatury/MAL_I_25.png",
    "model": "pliki/robocze/przebiegi/20261213_075001_903499/MAL_I_25/03_Model_Uzytkowy_LowPoly/MAL_I_25_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -1124,7 +1124,7 @@ window.KATALOG = {
    "opis": "Pękaty brzusiec zdobiony szerokim ornamentem geometrycznym składającym się z ośmiu identycznych rombów. Romby okolone są zielonym i białym ornamentem w kształcie zygzaków. U góry i u dołu identyczny pas ornamentu składającego się ze stylizowanych kwiatów i rombów z niebieską kropką. Krótka szyja zdobiona geometrycznie zygzakiem i półokrągłą falą. U podstawy pas ornamentu kropkowego. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na dno naklejona żółta taśma z nr 26.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry -, w jednym miejscu wyszczerbiony wylew.",
-   "miniatura": "miniatury/MAL_I_26.jpg",
+   "miniatura": "miniatury/MAL_I_26.png",
    "model": "pliki/robocze/przebiegi/20261212_134016_407956/MAL_I_26/03_Model_Uzytkowy_LowPoly/MAL_I_26_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -1245,7 +1245,7 @@ window.KATALOG = {
    "opis": "Pełnoplastyczna figura stojąca na prostokątnym cokole. Głowa przechylona na prawe ramię. Twarz wydłużona o dużym, wydatnym nosie i sumarycznie zaznaczonych rysach. Na głowie biały maforion o schematycznie zaznaczonych fałdach. Ubrana w zieloną suknię o prostych fałdach, na plecach czerwony płaszcz. W dłoniach, złożonych do modlitwy, trzyma białą chustę. Na brązowym cokole napis: С. МАРІА /św. Maria/.",
    "historia": null,
    "stan": null,
-   "miniatura": "miniatury/MAL_I_31.jpg",
+   "miniatura": "miniatury/MAL_I_31.png",
    "model": "pliki/robocze/naprawy_partia_1213/MAL_I_31_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -1364,7 +1364,7 @@ window.KATALOG = {
    "opis": "Figura pełnoplastyczna, stojąca na czterobocznym cokole, ujęta frontalnie. Twarz wydłużona, z krótką brodą o linearnie zaznaczonych rysach. Ubrany w długą suknię o schematycznie zaznaczonych, prostych fałdach. Na cokole napis: P. Jezus. 1853.",
    "historia": null,
    "stan": "Brak obu przedramion i korony na głowie.",
-   "miniatura": "miniatury/MAL_I_32.jpg",
+   "miniatura": "miniatury/MAL_I_32.png",
    "model": "pliki/robocze/korekta_partia_1257/MAL_I_32_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -1483,7 +1483,7 @@ window.KATALOG = {
    "opis": "Figura pełnoplastyczna, stojąca na prostokątnym cokole. Głowa lekko przechylona na lewe ramię, włosy długie, zaznaczone linearnie. Twarz szeroka, czoło niskie, nos prosty. Ręce zgięte w łokciach, dłonie złożone do modlitwy. Ubrany w niebieską szatę o sumarycznie wyodrębnionych, prostych fałdach. Na plecach czerwony płaszcz przerzucony przez lewe ramię i spływający wzdłuż torsu. Na obrzeżu cokołu napis: С. ІWANЬ. 1850.",
    "historia": null,
    "stan": null,
-   "miniatura": "miniatury/MAL_I_33.jpg",
+   "miniatura": "miniatury/MAL_I_33.png",
    "model": "pliki/robocze/korekta_23_33_36/MAL_I_33_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -1602,7 +1602,7 @@ window.KATALOG = {
    "opis": "Pełnoplastyczna figura Chrystusa stojącego frontalnie na cokole. Typ przedstawia ECCE HOMO. Twarz Chrystusa trójkątna, nos duży, mała broda, niskie czoło. Włosy sięgające do ramion, o linearnie zaznaczonych pasmach. Tors obnażony, o schematycznie przedstawionej muskulaturze. Na biodrach krótkie perisonium. Wzdłuż pleców spływający czerwony płaszcz zwinięty w rulon, z końcem przerzuconym przez lewe ramię.",
    "historia": null,
    "stan": "Brak obu przedramion, uszkodzona lewa noga.",
-   "miniatura": "miniatury/MAL_I_36.jpg",
+   "miniatura": "miniatury/MAL_I_36.png",
    "model": "pliki/robocze/korekta_23_33_36/MAL_I_36_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -1721,7 +1721,7 @@ window.KATALOG = {
    "opis": "Szklanica huculska wysoka u podstawy zdobiona pasem ornamentu kropkowego, u góry namalowana brązowa obręcz. Główny szeroki pas ornamentu geometrycznego obiegający szklanicę składa się z 9 połączonych niebieską kropką rombów z zewnątrz zielonych i kreskowanych pionowo, w środku żółtych i biało-brązowych. Na dole i u góry znajdują się 2 identyczne przylegające do rombów motywy ornamentu geometrycznego. Są to na brzegach brązowe zygzaki i żółty motyw odwróconej litery „V” przedzielone niebiesko-zielonym motywem w kształcie płatka kwiatu, dalej pas 2 zielonych gęsto kratkowanych ukośnie rombów i 2 niebieskich rombów połączonych białym motywem półokrągłym z brązowym środkiem. Kolory: zielony, żółty, brązowy, niebieski tło kremowe. Na dno naklejona pomarańczowa cena „280,-/29B/06”. Na dno naklejona żółta taśma z napisanym numerem 44.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Przetarcia szkliwa przy wylewie.",
-   "miniatura": "miniatury/MAL_I_44.jpg",
+   "miniatura": "miniatury/MAL_I_44.png",
    "model": "pliki/robocze/naprawy_partia_1213/MAL_I_44_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -1840,7 +1840,7 @@ window.KATALOG = {
    "opis": "Wazonik w formie rogatego barana z naczyniem w kształcie doniczki na grzbiecie. Naczynie dekorowane stylizowanym ornamentem roślinnym i geometrycznym. Na lewym boku duży romb zdobiony drobnym ornamentem roślinnym z 4 zielonymi kwiatkami z 3 płatkami i brązowym środkiem, w środku 2 mniejsze romby brązowy i zielony. Dookoła rombu 4 motywy tulipanów, wierzchołki otoczone zielonymi listkami z niebieskim środkiem. Na grzbiecie wpasowana doniczka zdobiona 3 rozetkami i kwiatkami w kształcie tulipanów na dekoracyjnych gałązkach dookoła. Z prawej strony bok barana pokrywa ornament roślinny: 2 motywy żółtej rozetki z gałązką, z 3 zielonymi listkami i większym stylizowanym trójlistnym kwiatem z czółkami. Na piersi barana ozdobna niebieska rozeta z sześcioma brązowymi listkami, na szyi pas 4 skierowanych ku dołowi tulipanów, powyżej mała głowa i duże skręcone zielone rogi. Nogi rozstawione szeroko zdobione ornamentem składającym się z kolorowych poziomych kresek, przylegający do zadu ogon dekorowany ukośnymi niebieskimi i brązowymi pasami z kolorowymi kropkami. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie pod brzuchem, wyryte „KAZIMIERZ WOŹNIAK” i naklejona żółta taśma z napisanym numerem 47.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
-   "miniatura": "miniatury/MAL_I_47.jpg",
+   "miniatura": "miniatury/MAL_I_47.png",
    "model": "pliki/robocze/korekta_partia_1257/MAL_I_47_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -1959,7 +1959,7 @@ window.KATALOG = {
    "opis": "Wazonik w formie rogatego barana z naczyniem w kształcie doniczki na grzbiecie. Naczynie dekorowane stylizowanym ornamentem roślinnym i geometrycznym. Na lewym boku duży romb przedzielony na 4 mniejsze motywem w kształcie litery „X” w kolorze brązowym z ornamentem z zielonymi kropkami z niebieskim kwiatkiem na skrzyżowaniu linii. 4 mniejsze zielono-brązowe-żółte romby zdobione z centralnie umieszczonym niebieskim kwiatkiem z brązowym środkiem. Wierzchołki głównego rombu okalają 2 stylizowane zielone liście, wzdłuż każdego boku na środku żółta rozetka z zielono-brązowym kwiatkiem w środku. Na prawym boku wazon w kształcie amfory z brązowymi uszami, a w nim 7 stylizowanych kwiatów z łodygami. Na dole 2 motywy tulipanów i 3 żółte rozetki z zielono-brązowymi płatkami przeplatane 2 zielonymi kwiatkami z 3 trójdzielnymi płatkami. Na grzbiecie wpasowana doniczka zdobiona dookoła u góry ornamentem geometrycznym w kształcie leżących brązowych klepsydr z dwustronnie umieszczonymi zielonymi trójkątami, motywy oddziela niebieska pionowa kreska. Poniżej pas ornamentu brązowego w kształcie falujących stożków skierowanych ku dołowi z zielonymi kulkami na wierzchołku. Na piersi barana ozdobny bukiet 5 kwiatów: 3 w kształcie rozetki, pomiędzy nimi zielone tulipany oraz poniżej 5 stylizowanych większych liści i łodygi. Na szyi pas 5 skierowanych ku dołowi tulipanów, powyżej mała głowa i duże skręcone zielone rogi, na szczycie głowy ozdobna rozetka. Nogi rozstawione szeroko zdobione ornamentem składającym się z kolorowych poziomych kresek, przylegający do zadu ogon obrysowany zielonym pasem ornamentu roślinnego z brązowymi kropkami, ogon biały z niebieskim małym rombem pomiędzy 2 zielonymi tulipanami. Spód brzucha biały nie rzeźbiony. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie naklejona żółta taśma z napisanym numerem 48.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry. Wazonik ma te same cechy stylowe jak nr 47, wskazuje to na K. Woźniaka.",
-   "miniatura": "miniatury/MAL_I_48.jpg",
+   "miniatura": "miniatury/MAL_I_48.png",
    "model": "pliki/robocze/korekta_partia_1257/MAL_I_48_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -2078,7 +2078,7 @@ window.KATALOG = {
    "opis": "Talerz mały z kołnierzem, na dnie w części środkowej mały kwiatek z 6 płatków i 6 listków, który obiega motyw w kształcie ornamentu geometrycznego złożonego z zielono-żółtych kropkowanych półkoli z zakreskowanymi pionowo środkami. Pomiędzy półkolami malowana brązowa gałązka. Na kołnierzu motyw zakropkowanego trójkąta z zakreskowanym ukośnie środkiem, pomiędzy nimi malowany brązowy biały mały romb. Kolory: zielony, żółty, brązowy, tło kremowe. U podstawy dziurka i szary sznurek do zawieszenia na ścianę. Na dno naklejona żółta taśma z napisanym numerem 93.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe przetarcia otoku talerzyka.",
-   "miniatura": "miniatury/MAL_I_93.jpg",
+   "miniatura": "miniatury/MAL_I_93.png",
    "model": "pliki/robocze/korekta_I93_lowpoly/MAL_I_93_lowpoly_z_highpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -2197,7 +2197,7 @@ window.KATALOG = {
    "opis": "Na 4 krótkich masywnych nóżkach, brzusiec kształtu spłaszczonego koła. Szyja wąska, cylindryczna z podwójnym pierścieniem. Uszy białe, z zielono-niebieskimi listkami, w kształcie litery „J” umocowane na wysokości 2/3 długości szyi przylegające do górnej części obwodu brzucha. Dekoracja dwustronna, na awersie zielony wydatny kogut z brązowymi koralami i grzebieniem z 5 piórami w ogonie otoczony stylizowanymi 4 tulipanami z ozdobnymi łodygami i liśćmi i rozetką. Na rewersie ozdobny wazon w kształcie amfory z brązowymi uszami i kwiatkiem na brzuchu. W wazonie gęsto zdobiony bukiet 7 kwiatów: po bokach 2 tulipany, i 3 żółte rozetki pomiędzy, nimi zielony kwiatek z trójdzielnymi płatkami i czułkami z niebieską kropką. Bok brzucha zdobiony pasem ornamentu geometrycznego, brązowymi rombami z niebieskim kwiatkiem z 4 płatków i zielonymi trójkątami po bokach. Szyja z kropkowanym pierścieniem i ornamentem geometryczno-roślinnym, tulipany przeplatane stożkiem z kropką, u samej góry brązowe i zielone kropki obiegające od spodu biały wylew. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie wyryte „OŁAWA” oraz naklejona żółta taśma z napisanym numerem 102.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
-   "miniatura": "miniatury/MAL_I_102.jpg",
+   "miniatura": "miniatury/MAL_I_102.png",
    "model": "pliki/robocze/przebiegi/20261212_134016_407956/MAL_I_102/03_Model_Uzytkowy_LowPoly/MAL_I_102_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -2317,7 +2317,7 @@ window.KATALOG = {
    "opis": "Na 4 krótkich masywnych nóżkach, brzusiec kształtu spłaszczonego koła. Szyja wąska, cylindryczna z podwójnym pierścieniem. Uszy białe, malutkie, z dziurką na sznurek do powieszenia na szyję. Dekoracja dwustronna, na awersie zielony rogaty jeleń nad nim postać zielonego ptaka z niebieską głową i zakratkowanym ukośnie brązowo-żółtym piórem. Dookoła stylizowane 2 kwiatki z ozdobnymi łodygami i liśćmi : tulipan i rozetka. Na rewersie ozdobny brązowy romb z 4 zielonymi kwiatkami w wierzchołkach, w środku rombu niebieski geometryczny motyw z zielonymi kwiatkami z brązowym środkiem i 3 płatkami z żółtą falbanką, tworzy dekoracyjną rozetkę. Bok brzucha zdobiony pasowo ornamentem geometrycznym , brązowymi rombami z zieloną kropką w środku i zielonymi trójkątami po bokach i oddzielone niebieską pozioma kreską. Szyja z kropkowanym pierścieniem i ornamentem geometrycznym w kształcie leżących brązowych klepsydr z zielonymi trójkątami po bokach z pionową niebieską linią. Biały wylew zdobiony brązowym zygzakiem, pierścień dwustronnie obrysowany żółtą obręczą. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie naklejona żółta taśma z napisanym numerem 103.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
-   "miniatura": "miniatury/MAL_I_103.jpg",
+   "miniatura": "miniatury/MAL_I_103.png",
    "model": "pliki/robocze/korekta_I103/MAL_I_103_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -2432,7 +2432,7 @@ window.KATALOG = {
    "opis": "Naczynie pierścieniowate, na 4 krótkich masywnych nóżkach, brzusiec w kształcie okrągłego rogala. Po bokach pierścienia 2 uchwyty z małą dziurką na sznurek do zawieszenia na szyję. Dekoracja dwustronna roślinna, na awersie 8 ozdobnych kwiatków z cienkimi, rytymi, krótkimi łodygami, zielono-brązowymi listkami , 3 obrysowane żółtą falbanką 6 płatkowe rozetki, 3 stylizowane tulipany i 2 w kształcie zielonego dzwonka z żółtą falbanką u góry. Wewnętrzna płaszczyzna kołacza zdobiona kolorowymi kropkami i dwustronnie obrysowana ornamentem z drobnych brązowo-niebieskich i brązowo-zielonych kropeczek na rewersie, na którym 4 stylizowane motywy kwiatów w kształcie dzwonków skierowanych poziomo do zewnątrz połączonych żółtymi 2 listkami z ozdobną falbanką. Szyja obrysowana cienkim pasem ornamenty kropkowego, z białym wylewem i wypukłym pierścieniem z kolorowymi kropkami. Poniżej na szyi i zewnętrznej części kołacza ornament geometrycznym składającym się z leżących brązowych rombów z zielonymi trójkątami z niebieską pionową kreską pomiędzy. Zewnętrzna płaszczyzna kołacza obrysowana 2 żółtymi. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie naklejona żółta taśma z napisanym numerem 128.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
-   "miniatura": "miniatury/MAL_I_128.jpg",
+   "miniatura": "miniatury/MAL_I_128.png",
    "model": "pliki/robocze/przebiegi/20261212_134016_407956/MAL_I_128/03_Model_Uzytkowy_LowPoly/MAL_I_128_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -2552,7 +2552,7 @@ window.KATALOG = {
    "opis": "Na 4 krótkich masywnych nóżkach, brzusiec kształtu spłaszczonego koła. Szyja wąska, cylindryczna zdobiona podłużnymi stylizowanymi liśćmi z żółtym wypukłym pierścieniem. Uszy małe białe z dziurką do zawieszenia na szyi, przylegające do górnej części obwodu brzucha. Dekoracja dwustronna, na awersie zielony wydatny ptak z brązowym grzebieniem i 3 piórami w ogonie otoczony stylizowanymi 3 rozetkami o 6 płatkach z brązowymi sterczącymi listkami obrysowanymi żółtą falbanką. Na rewersie ozdobny bukiet z 2 stylizowanych tulipanów z małymi 2 rozetkami z 8 płatków u dołu. U góry ozdobna rozetka z ostro zakończonych płatków otoczona kreseczkami z brązową kropką na końcu. Bok brzucha obrysowany 2 cienkimi żółtymi obręczami, zdobiony pasem ornamentu roślinnego, rozetką z 8 płatków przeplataną brązowymi i zielonymi falistymi listkami. Szyja przy wylewie zdobiona żółtą cienką obręczą. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie wyryte „WIERBIWIESKA/I” oraz naklejona żółta taśma z napisanym numerem 130.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
-   "miniatura": "miniatury/MAL_I_130.jpg",
+   "miniatura": "miniatury/MAL_I_130.png",
    "model": "pliki/robocze/przebiegi/20261212_134016_407956/MAL_I_130/03_Model_Uzytkowy_LowPoly/MAL_I_130_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -2672,7 +2672,7 @@ window.KATALOG = {
    "opis": "Naczynie pierścieniowate, na 4 krótkich masywnych nóżkach. nóżkach, brzusiec w kształcie okrągłego obwarzanka.. Po bokach pierścienia 2 uchwyty z małą dziurką na sznurek do zawieszenia na szyję. Dekoracja dwustronna roślinna. Na rewersie kołacz zdobiony 4 żółtymi, małymi rozetkami zakończonymi falbanką, połączonymi cienką wicią roślinną składającą się z brązowej kropki i dwóch niebieskich płatków. U góry i u dołu 4 sylwetki zielonych ptaszków z zakratkowanym ukośnie piórkiem, przedstawione z profilu z dziubkiem, grzebieniem i oczkiem, głowa niebieska. Ptaszki u dołu mają dziubki zwrócone na zewnątrz, u góry ku sobie. Na rewersie 8 motywów kwiatków, 4 podłużne motywy roślinne na cienkiej łodydze kwiat tulipana, po bokach małe niebieskie dzwonki z żółtą falbanką u góry, z podłużnymi brązowymi i zielonymi falowanymi liśćmi, przeplatane 4 rozetkami obrysowanymi żółtą falbanką. Wewnętrzna płaszczyzna kołacza zdobiona kolorowymi kropkami i rombami, obrysowana 2 żółtymi cienkimi obręczami. Szyja z białym wylewem obrysowana 2 cienkimi żółtymi obręczami, z wypukłym pierścieniem z kolorowymi kropkami, poniżej motyw roślinny w kształcie skierowanego ku dołowi tulipana przeplatany zielono-brązowym geometrycznym stożkiem. Na zewnętrznej części kołacza ornament geometrycznym składającym się z leżących brązowych rombów z zielonymi trójkątami, z niebieską pionową kreską pomiędzy. Zewnętrzna płaszczyzna kołacza obrysowana 2 żółtymi obręczami. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie naklejona żółta taśma z napisanym numerem 131.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-, lewe małe ucho z dziurka sklejone.",
-   "miniatura": "miniatury/MAL_I_131.jpg",
+   "miniatura": "miniatury/MAL_I_131.png",
    "model": "pliki/robocze/przebiegi/20261212_134016_407956/MAL_I_131/03_Model_Uzytkowy_LowPoly/MAL_I_131_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -2792,7 +2792,7 @@ window.KATALOG = {
    "opis": "Naczynie pierścieniowate, na 4 krótkich masywnych nóżkach, brzusiec w kształcie okrągłego rogala. Po bokach pierścienia 2 uchwyty z małą dziurką na sznurek do zawieszenia na szyję. Dekoracja dwustronna roślinna, na awersie 8 ozdobnych kwiatków 4 zielono-brązowe rozetki obrysowane żółtą falbanką, przeplatane 4 zielono-brązowymi, skierowanymi do środka dzwonkami z 2 ozdobnymi zielonymi falistymi listkami z brązową jakby kokardką. Wewnętrzna płaszczyzna kołacza zdobiona kolorowymi kropkami i rombami, i dwustronnie obrysowana żółtymi obręczami i ornamentem z drobnych brązowo-zielonych kropek. Na awersie 8 motywów kwiatów u góry i u dołu 2 stylizowane motywy w kształcie 2 dzwonków skierowanych poziomo do zewnątrz połączonych żółto-brązowym z 8 płatków mniejszym kwiatuszkiem, po bokach 2 rozetki obrysowane żółtą ozdobną falbanką. Pomiędzy nimi 4 motywy brązowo-żółtego owalnego kwiatka z 4 podłużnymi, układającymi się w literę „X” listkami. Szyja obrysowana cienkim pasem ornamenty kropkowego, z białym wylewem i wypukłym zielonym pierścieniem. Zewnętrzna płaszczyzna kołacza obrysowana 2 żółtymi obręczami pomiędzy którymi pas ornamentu kropkowego. Kolory: zielony, żółty, brązowy, tło kremowe. Na spodzie wyryte cyrylicą: „ĆWIŁYK” naklejona żółta taśma z napisanym numerem 132.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
-   "miniatura": "miniatury/MAL_I_132.jpg",
+   "miniatura": "miniatury/MAL_I_132.png",
    "model": "pliki/robocze/przebiegi/20261212_134016_407956/MAL_I_132/03_Model_Uzytkowy_LowPoly/MAL_I_132_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -2912,7 +2912,7 @@ window.KATALOG = {
    "opis": "Dzbanek gruszkowaty, szyjka wysoka, lekko rozszerzona, wygięta w wylew, z wypukłym, pofalowanym, zdobionym, obrysowanym kropkami pierścieniem, poniżej mniejszy zielony wypukły talerzyk. Ucho białe wydłużone w kształcie litery „C”, zdobione niebieskimi i zielonymi płatkami z brązową kropką. Dekoracja roślinna z symetrycznymi 2 sylwetkami zielonego koguta z 4 piórami i zakratkowanym ukoście żółto-brązowym skrzydłem. Pod uchem u dołu wkomponowana sylwetka zielonego ptaszka z żółtym dziubkiem i obrysowanym falbanką żółtym ogonem i niebieską główką. Sylwetki ptaków otaczają stylizowane kwiatki, rozetki i tulipany na łodygach z liśćmi. Przy szyi brązowy zygzak zakończony małymi kreseczkami z zieloną kropką na dole. Kolory: zielony, żółty, brązowy, niebieski, tło kremowe. Na spodzie naklejona żółta taśma z napisanym numerem 133.",
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
-   "miniatura": "miniatury/MAL_I_133.jpg",
+   "miniatura": "miniatury/MAL_I_133.png",
    "model": "pliki/robocze/naprawy_partia_1213/MAL_I_133_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
@@ -3031,14 +3031,14 @@ window.KATALOG = {
    "opis": "Postacie Chrystusa i Matki Boskiej stojące frontalnie, ujęte schematycznie, o linearnie zaznaczonych włosach i szatach z motywem wyciskanych kół i pasów. Lewa ręka Chrystusa wskazuje na serce z krzyżem w płomieniach na piersi. Prawa ręka opuszczona wzdłuż ciała. Na głowie Matki Boskiej schematycznie zaznaczona chusta. Ręce wyciągnięte do przodu.",
    "historia": null,
    "stan": "Brak dłoni u Matki Boskiej.",
-   "miniatura": "miniatury/MAL_I_178.jpg",
-   "model": "pliki/robocze/korekta_178_23/MAL_I_178_lowpoly_z_highpoly.glb",
+   "miniatura": "miniatury/MAL_I_178.png",
+   "model": "pliki/robocze/korekta_178_23/MAL_I_178_lowpoly_z_highpoly.glb?v=dno-r1",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
-     "szerokosc": 153.73199462890625,
-     "glebokosc": 129.3040008544922,
-     "wysokosc": 413.0480041503906
+     "szerokosc": 151.99000549316406,
+     "glebokosc": 127.16000366210938,
+     "wysokosc": 413.04998779296875
     },
     "skala": "Wysokość wg karty katalogowej: 430,0 mm; przymiar na _D1A9310.jpg: 24,1545 px/mm (kontrola) Wymiary LowPoly zmierzono ponownie po korekcie podstawy.",
     "sprzet": "Canon EOS R5 C, EF100mm f/2.8L Macro IS USM; f/11, ISO 800",
@@ -3100,11 +3100,19 @@ window.KATALOG = {
      "zgodny": true
     },
     "glb": {
-     "mb": 38.43,
-     "trojkaty": 344771
+     "mb": 13.11,
+     "trojkaty": 355524
     },
     "odchylka": null,
     "obrazy": [
+     {
+      "src": "pliki/robocze/korekta_178_23/MAL_I_178_porownanie_spodu.jpg",
+      "opis": "Spód: fotografia _D1A9549 i model z odtworzoną ścianką i otworem"
+     },
+     {
+      "src": "pliki/robocze/korekta_178_23/MAL_I_178_porownanie_podstawy.jpg",
+      "opis": "Podstawa przed i po usunięciu resztek blatu i czarnych odłamków"
+     },
      {
       "src": "pliki/robocze/korekta_178_23/MAL_I_178_porownanie_ubytku.jpg",
       "opis": "Oryginalny ubytek z przodu na zdjęciu i w LowPoly"
@@ -3126,7 +3134,7 @@ window.KATALOG = {
      "metadane": "pliki/robocze/korekta_178_23/MAL_I_178_z_highpoly.json"
     }
    },
-   "uwaga_modelu": "LowPoly uproszczono z oczyszczonego HighPoly. Dolna krawędź zachowuje oryginalny ubytek z przodu i otwarty spód.",
+   "uwaga_modelu": "LowPoly uproszczono z oczyszczonego HighPoly. Usunięto resztki blatu i ciemne odłamki skanu. Dolna krawędź leży na płaszczyźnie styku z blatem; zachowano oryginalny ubytek z przodu. Grubą ściankę od spodu (ok. 11 mm) i głęboki otwór odtworzono według zdjęcia _D1A9549 – wnętrze powyżej skanu jest przybliżone.",
    "wersja_robocza": true,
    "highpoly_bez_stolu": {
     "trojkaty": 18753021,
@@ -3149,7 +3157,7 @@ window.KATALOG = {
    "opis": "Postać nagiego putta, siedzącego na chmurze. Figura niepełnoplastyczna, przyścienna, wydrążona z tyłu. Głowa przechylona na lewe ramię. Twarz pełna, włosy krótkie, ułożone w faliste pukle, z lokiem nad czołem. Tors obnażony. Na prawej nodze powyżej kolana fragment złoconej draperii. Nogi ugięte w kolanach; lewa noga wysunięta do przodu.",
    "historia": null,
    "stan": "Brak obu rąk.",
-   "miniatura": "miniatury/MAL_I_292.jpg",
+   "miniatura": "miniatury/MAL_I_292.png",
    "model": "pliki/robocze/korekta_partia_1257/MAL_I_292_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
@@ -3264,7 +3272,7 @@ window.KATALOG = {
    "opis": "Postać małego dziecka na obłoku. Sylwetka nieco pochylona ku przodowi. Klęczy na prawej nodze, lewa wyprostowana, postawiona z przodu. Ciało skręcone od pasa w górę w lewą stronę. Kręcone włosy.",
    "historia": null,
    "stan": "Ślady pożaru. Brak rąk. Polichromia i złocenia niemal w całości zniszczone.",
-   "miniatura": "miniatury/MAL_I_611.jpg",
+   "miniatura": "miniatury/MAL_I_611.png",
    "model": "pliki/robocze/naprawy_partia_1213/MAL_I_611_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
