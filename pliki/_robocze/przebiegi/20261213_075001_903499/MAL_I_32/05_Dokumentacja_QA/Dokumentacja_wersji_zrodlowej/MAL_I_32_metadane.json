@@ -1,0 +1,156 @@
+{
+  "inventory_number": "MAL I.32",
+  "slug": "MAL_I_32",
+  "object_name": "Chrystus",
+  "collection": "Rzeźba ludowa",
+  "processing_date": "2026-12-13 11:11",
+  "operator": "Przetwarzanie automatyczne: RemBG, RealityScan i Blender",
+  "method_and_equipment": {
+    "method": "SfM/MVS, maski RemBG BiRefNet",
+    "camera_model": "Canon EOS R5 C",
+    "lens": "EF100mm f/2.8L Macro IS USM",
+    "image_resolution_px": [
+      8192,
+      5464
+    ],
+    "exposure": "f/11, ISO 800",
+    "calibration_targets": [
+      "_D1A7622.jpg",
+      "_D1A7623.jpg",
+      "_D1A7624.jpg",
+      "_D1A7625.jpg"
+    ]
+  },
+  "photos": {
+    "source_folder": "I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.32",
+    "total_in_folder": 248,
+    "used_for_reconstruction": 233,
+    "excluded": [
+      "_D1A7622.jpg",
+      "_D1A7623.jpg",
+      "_D1A7624.jpg",
+      "_D1A7625.jpg"
+    ],
+    "submitted_to_alignment": 244,
+    "bottom_registered": 0,
+    "bottom_submitted": 8
+  },
+  "masks_used": true,
+  "point_cloud": {
+    "file": "01_Chmura_Punktow/MAL_I_32_chmura_punktow.xyz",
+    "format": "XYZRGB (ASCII, X Y Z R G B) – chmura kolorowa",
+    "points_count": 12000000,
+    "unit": "m",
+    "color_source": "tekstura 8K modelu HighPoly",
+    "spacing_3_regions_mm": [
+      {
+        "name": "Obszar 1: Góra obiektu",
+        "center_m": [
+          0.06268622726202011,
+          0.009255796670913696,
+          0.37192243337631226
+        ],
+        "radius_mm": 25.0,
+        "count": 254040,
+        "median_mm": 0.0428,
+        "p95_mm": 0.0886
+      },
+      {
+        "name": "Obszar 2: Część środkowa",
+        "center_m": [
+          -0.042474132031202316,
+          0.006048333831131458,
+          0.25674957036972046
+        ],
+        "radius_mm": 25.0,
+        "count": 253332,
+        "median_mm": 0.0429,
+        "p95_mm": 0.0886
+      },
+      {
+        "name": "Obszar 3: Dolna partia / podstawa",
+        "center_m": [
+          -0.04106403514742851,
+          0.02221013233065605,
+          0.022231658920645714
+        ],
+        "radius_mm": 25.0,
+        "count": 264192,
+        "median_mm": 0.0425,
+        "p95_mm": 0.0889
+      }
+    ],
+    "kontrola_koloru": {
+      "plik": "MAL_I_32_chmura_punktow.xyz",
+      "bajty": 452659395,
+      "probki_wierszy": 15000,
+      "wiersze_6_kolumn_proc": 100.0,
+      "kolor_w_zakresie_0_255": true,
+      "kolor_niestaly": true,
+      "srednia_rgb_probek": [
+        101.6,
+        75.7,
+        57.3
+      ],
+      "status": "spełnia"
+    },
+    "origin": "Próbkowanie powierzchni HighPoly"
+  },
+  "models": {
+    "high_poly": {
+      "file": "02_Model_Archiwalny_HighPoly/MAL_I_32_highpoly.obj",
+      "triangles": 11318664,
+      "vertices": 5659353,
+      "texture": {
+        "plik": "MAL_I_32_highpoly_u1_v1_diffuse.png",
+        "rozdzielczosc": [
+          8192,
+          8192
+        ]
+      }
+    },
+    "low_poly": {
+      "file": "03_Model_Uzytkowy_LowPoly/MAL_I_32_lowpoly.glb",
+      "file_size_mb": 16.31,
+      "triangles": 279981,
+      "textures": "BaseColor 4096² JPG + ORM 2048² + Normal 2048² (bake z HighPoly)",
+      "deviation_vs_highpoly_mm": {
+        "tol_mm": 1.0,
+        "median_mm": 0.0052,
+        "mean_mm": 0.0072,
+        "p95_mm": 0.0217,
+        "p99_mm": 0.0329,
+        "max_mm": 0.1963,
+        "within_tol_pct": 100.0,
+        "probki": 300000
+      }
+    },
+    "stl_export": {
+      "file": "04_Eksport_Geometrii/MAL_I_32_geometria.stl",
+      "format": "Binary STL",
+      "triangles": 11318664,
+      "unit": "m"
+    }
+  },
+  "scale": {
+    "unit": "m (1 jednostka = 1 metr)",
+    "scaling_method": "Wysokość wg karty katalogowej: 375,0 mm; przymiar na _D1A7622.jpg: 19,25 px/mm (kontrola)",
+    "scale_factor": 0.013162660153936957,
+    "dimensions_model_mm": {
+      "height_Z": 383.85,
+      "width_X": 134.0,
+      "depth_Y": 103.94
+    },
+    "dimensions_catalogue": "37,5 cm"
+  },
+  "interpolated_or_filled_areas": [
+    "Obszary interpolowane wymagają porównania ze zdjęciami.",
+    "Czyszczenie podstawy: {'hp_usuniete_wierzcholki': 0, 'lp_usuniete_wierzcholki': 0}",
+    "Materiał przybliżony: wood_polychrome."
+  ],
+  "warnings": [
+    "Odbiór wizualny oczekuje. Dokładność względem oryginału niepotwierdzona.",
+    "Główny komponent: 233/244 zdjęć, w tym 0/8 ujęć spodu."
+  ],
+  "id_przebiegu": "20261213_075001_903499"
+}

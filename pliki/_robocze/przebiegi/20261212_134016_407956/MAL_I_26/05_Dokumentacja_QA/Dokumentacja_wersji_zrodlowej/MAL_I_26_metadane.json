@@ -1,0 +1,150 @@
+{
+  "inventory_number": "MAL I.26",
+  "slug": "MAL_I_26",
+  "object_name": "Wazon huculski duży",
+  "collection": "Ceramika huculska",
+  "processing_date": "2026-12-13 01:37",
+  "operator": "Przetwarzanie automatyczne: RemBG, RealityScan i Blender",
+  "method_and_equipment": {
+    "method": "SfM/MVS, maski RemBG BiRefNet",
+    "camera_model": "Canon EOS R5 C",
+    "lens": "EF100mm f/2.8L Macro IS USM",
+    "image_resolution_px": [
+      8192,
+      5464
+    ],
+    "exposure": "f/8, ISO 800",
+    "calibration_targets": [
+      "_D1A4498.jpg",
+      "_D1A4499.jpg",
+      "_D1A4500.jpg"
+    ]
+  },
+  "photos": {
+    "source_folder": "I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.26",
+    "total_in_folder": 274,
+    "used_for_reconstruction": 271,
+    "excluded": [
+      "_D1A4498.jpg",
+      "_D1A4499.jpg",
+      "_D1A4500.jpg"
+    ]
+  },
+  "masks_used": true,
+  "point_cloud": {
+    "file": "01_Chmura_Punktow/MAL_I_26_chmura_punktow.xyz",
+    "format": "XYZRGB (ASCII, X Y Z R G B) – chmura kolorowa",
+    "points_count": 12000000,
+    "unit": "m",
+    "color_source": "tekstura 8K modelu HighPoly",
+    "spacing_3_regions_mm": [
+      {
+        "name": "Obszar 1: Góra obiektu",
+        "center_m": [
+          -0.04366879537701607,
+          -0.0007377350702881813,
+          0.2148200273513794
+        ],
+        "radius_mm": 25.0,
+        "count": 369905,
+        "median_mm": 0.0463,
+        "p95_mm": 0.0965
+      },
+      {
+        "name": "Obszar 2: Część środkowa",
+        "center_m": [
+          -0.07201113551855087,
+          -0.0009383763535879552,
+          0.1377657651901245
+        ],
+        "radius_mm": 25.0,
+        "count": 204929,
+        "median_mm": 0.0463,
+        "p95_mm": 0.0962
+      },
+      {
+        "name": "Obszar 3: Dolna partia / podstawa",
+        "center_m": [
+          0.04662191495299339,
+          0.0018703076057136059,
+          0.003505904693156481
+        ],
+        "radius_mm": 25.0,
+        "count": 203453,
+        "median_mm": 0.0461,
+        "p95_mm": 0.0966
+      }
+    ],
+    "kontrola_koloru": {
+      "plik": "MAL_I_26_chmura_punktow.xyz",
+      "bajty": 461106277,
+      "probki_wierszy": 15000,
+      "wiersze_6_kolumn_proc": 100.0,
+      "kolor_w_zakresie_0_255": true,
+      "kolor_niestaly": true,
+      "srednia_rgb_probek": [
+        144.4,
+        115.7,
+        87.4
+      ],
+      "status": "spełnia"
+    },
+    "origin": "Próbkowanie powierzchni HighPoly"
+  },
+  "models": {
+    "high_poly": {
+      "file": "02_Model_Archiwalny_HighPoly/MAL_I_26_highpoly.obj",
+      "triangles": 21153342,
+      "vertices": 10576673,
+      "texture": {
+        "plik": "MAL_I_26_highpoly_u1_v1_diffuse.png",
+        "rozdzielczosc": [
+          8192,
+          8192
+        ]
+      }
+    },
+    "low_poly": {
+      "file": "03_Model_Uzytkowy_LowPoly/MAL_I_26_lowpoly.glb",
+      "file_size_mb": 17.78,
+      "triangles": 279968,
+      "textures": "BaseColor 4096² JPG + ORM 2048² + Normal 2048² (bake z HighPoly)",
+      "deviation_vs_highpoly_mm": {
+        "tol_mm": 1.0,
+        "median_mm": 0.006,
+        "mean_mm": 0.0079,
+        "p95_mm": 0.0223,
+        "p99_mm": 0.0325,
+        "max_mm": 0.2211,
+        "within_tol_pct": 100.0,
+        "probki": 300000
+      }
+    },
+    "stl_export": {
+      "file": "04_Eksport_Geometrii/MAL_I_26_geometria.stl",
+      "format": "Binary STL",
+      "triangles": 21153342,
+      "unit": "m"
+    }
+  },
+  "scale": {
+    "unit": "m (1 jednostka = 1 metr)",
+    "scaling_method": "Wysokość wg karty katalogowej: 230,0 mm; przymiar na _D1A4498.jpg: 25,2733 px/mm (kontrola)",
+    "scale_factor": 0.008722087145229354,
+    "dimensions_model_mm": {
+      "height_Z": 230.05,
+      "width_X": 144.01,
+      "depth_Y": 143.87
+    },
+    "dimensions_catalogue": "Wysokość 23 cm; Ø brzucha 15,5 cm; Ø podstawy 10 cm; wys. szyi 2,5 cm"
+  },
+  "interpolated_or_filled_areas": [
+    "Obszary interpolowane wymagają porównania ze zdjęciami.",
+    "Czyszczenie podstawy: {'hp_usuniete_wierzcholki': 0, 'lp_usuniete_wierzcholki': 0}",
+    "Materiał przybliżony: ceramic_glazed."
+  ],
+  "warnings": [
+    "Odbiór wizualny oczekuje. Dokładność względem oryginału niepotwierdzona."
+  ],
+  "id_przebiegu": "20261212_134016_407956"
+}

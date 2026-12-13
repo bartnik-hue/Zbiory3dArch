@@ -1,0 +1,150 @@
+{
+  "inventory_number": "MAL I.33",
+  "slug": "MAL_I_33",
+  "object_name": "Św. Jan",
+  "collection": "Rzeźba ludowa",
+  "processing_date": "2026-12-12 23:49",
+  "operator": "Przetwarzanie automatyczne: RemBG, RealityScan i Blender",
+  "method_and_equipment": {
+    "method": "SfM/MVS, maski RemBG BiRefNet",
+    "camera_model": "Canon EOS R5 C",
+    "lens": "EF100mm f/2.8L Macro IS USM",
+    "image_resolution_px": [
+      8192,
+      5464
+    ],
+    "exposure": "f/11, ISO 800",
+    "calibration_targets": [
+      "_D1A8132.jpg",
+      "_D1A8133.jpg",
+      "_D1A8134.jpg"
+    ]
+  },
+  "photos": {
+    "source_folder": "I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.33",
+    "total_in_folder": 309,
+    "used_for_reconstruction": 306,
+    "excluded": [
+      "_D1A8132.jpg",
+      "_D1A8133.jpg",
+      "_D1A8134.jpg"
+    ]
+  },
+  "masks_used": true,
+  "point_cloud": {
+    "file": "01_Chmura_Punktow/MAL_I_33_chmura_punktow.xyz",
+    "format": "XYZRGB (ASCII, X Y Z R G B) – chmura kolorowa",
+    "points_count": 12000000,
+    "unit": "m",
+    "color_source": "tekstura 8K modelu HighPoly",
+    "spacing_3_regions_mm": [
+      {
+        "name": "Obszar 1: Góra obiektu",
+        "center_m": [
+          -0.08070725202560425,
+          -0.008104703389108181,
+          0.38237813115119934
+        ],
+        "radius_mm": 25.0,
+        "count": 126796,
+        "median_mm": 0.0479,
+        "p95_mm": 0.0994
+      },
+      {
+        "name": "Obszar 2: Część środkowa",
+        "center_m": [
+          0.060582034289836884,
+          0.0227139163762331,
+          0.2145882546901703
+        ],
+        "radius_mm": 25.0,
+        "count": 210001,
+        "median_mm": 0.0478,
+        "p95_mm": 0.0994
+      },
+      {
+        "name": "Obszar 3: Dolna partia / podstawa",
+        "center_m": [
+          -0.04760139435529709,
+          0.0011972610373049974,
+          0.03337794169783592
+        ],
+        "radius_mm": 25.0,
+        "count": 207548,
+        "median_mm": 0.0476,
+        "p95_mm": 0.0993
+      }
+    ],
+    "kontrola_koloru": {
+      "plik": "MAL_I_33_chmura_punktow.xyz",
+      "bajty": 447471843,
+      "probki_wierszy": 15000,
+      "wiersze_6_kolumn_proc": 100.0,
+      "kolor_w_zakresie_0_255": true,
+      "kolor_niestaly": true,
+      "srednia_rgb_probek": [
+        81.2,
+        66.3,
+        58.8
+      ],
+      "status": "spełnia"
+    },
+    "origin": "Próbkowanie powierzchni HighPoly"
+  },
+  "models": {
+    "high_poly": {
+      "file": "02_Model_Archiwalny_HighPoly/MAL_I_33_highpoly.obj",
+      "triangles": 17823577,
+      "vertices": 8912999,
+      "texture": {
+        "plik": "MAL_I_33_highpoly_u1_v1_diffuse.png",
+        "rozdzielczosc": [
+          8192,
+          8192
+        ]
+      }
+    },
+    "low_poly": {
+      "file": "03_Model_Uzytkowy_LowPoly/MAL_I_33_lowpoly.glb",
+      "file_size_mb": 16.18,
+      "triangles": 279994,
+      "textures": "BaseColor 4096² JPG + ORM 2048² + Normal 2048² (bake z HighPoly)",
+      "deviation_vs_highpoly_mm": {
+        "tol_mm": 1.0,
+        "median_mm": 0.0058,
+        "mean_mm": 0.0076,
+        "p95_mm": 0.0221,
+        "p99_mm": 0.0329,
+        "max_mm": 0.1164,
+        "within_tol_pct": 100.0,
+        "probki": 300000
+      }
+    },
+    "stl_export": {
+      "file": "04_Eksport_Geometrii/MAL_I_33_geometria.stl",
+      "format": "Binary STL",
+      "triangles": 17823577,
+      "unit": "m"
+    }
+  },
+  "scale": {
+    "unit": "m (1 jednostka = 1 metr)",
+    "scaling_method": "Wysokość wg karty katalogowej: 380,0 mm; przymiar na _D1A8132.jpg: 17,75 px/mm (kontrola)",
+    "scale_factor": 0.009074353996075259,
+    "dimensions_model_mm": {
+      "height_Z": 384.02,
+      "width_X": 147.31,
+      "depth_Y": 118.42
+    },
+    "dimensions_catalogue": "38 cm"
+  },
+  "interpolated_or_filled_areas": [
+    "Obszary interpolowane wymagają porównania ze zdjęciami.",
+    "Czyszczenie podstawy: {'hp_usuniete_wierzcholki': 0, 'lp_usuniete_wierzcholki': 0}",
+    "Materiał przybliżony: wood_polychrome."
+  ],
+  "warnings": [
+    "Odbiór wizualny oczekuje. Dokładność względem oryginału niepotwierdzona."
+  ],
+  "id_przebiegu": "20261212_134016_407956"
+}

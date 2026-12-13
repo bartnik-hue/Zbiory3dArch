@@ -1,0 +1,150 @@
+{
+  "inventory_number": "MAL I.611",
+  "slug": "MAL_I_611",
+  "object_name": "Rzeźba – putto na obłoku",
+  "collection": "Rzeźba barokowa",
+  "processing_date": "2026-12-12 23:49",
+  "operator": "Przetwarzanie automatyczne: RemBG, RealityScan i Blender",
+  "method_and_equipment": {
+    "method": "SfM/MVS, maski RemBG BiRefNet",
+    "camera_model": "Canon EOS R5 C",
+    "lens": "EF100mm f/2.8L Macro IS USM",
+    "image_resolution_px": [
+      8192,
+      5464
+    ],
+    "exposure": "f/11, ISO 800",
+    "calibration_targets": [
+      "_D1A8751.jpg",
+      "_D1A8752.jpg",
+      "_D1A8753.jpg"
+    ]
+  },
+  "photos": {
+    "source_folder": "I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.611",
+    "total_in_folder": 304,
+    "used_for_reconstruction": 301,
+    "excluded": [
+      "_D1A8751.jpg",
+      "_D1A8752.jpg",
+      "_D1A8753.jpg"
+    ]
+  },
+  "masks_used": true,
+  "point_cloud": {
+    "file": "01_Chmura_Punktow/MAL_I_611_chmura_punktow.xyz",
+    "format": "XYZRGB (ASCII, X Y Z R G B) – chmura kolorowa",
+    "points_count": 12000000,
+    "unit": "m",
+    "color_source": "tekstura 8K modelu HighPoly",
+    "spacing_3_regions_mm": [
+      {
+        "name": "Obszar 1: Góra obiektu",
+        "center_m": [
+          0.09522348642349243,
+          0.0329781174659729,
+          0.4937238097190857
+        ],
+        "radius_mm": 25.0,
+        "count": 52789,
+        "median_mm": 0.0962,
+        "p95_mm": 0.1984
+      },
+      {
+        "name": "Obszar 2: Część środkowa",
+        "center_m": [
+          -0.14758266508579254,
+          0.06977248936891556,
+          0.16871197521686554
+        ],
+        "radius_mm": 25.0,
+        "count": 49552,
+        "median_mm": 0.0956,
+        "p95_mm": 0.2009
+      },
+      {
+        "name": "Obszar 3: Dolna partia / podstawa",
+        "center_m": [
+          0.16112950444221497,
+          -0.003979658707976341,
+          0.005357064306735992
+        ],
+        "radius_mm": 25.0,
+        "count": 37582,
+        "median_mm": 0.0962,
+        "p95_mm": 0.1996
+      }
+    ],
+    "kontrola_koloru": {
+      "plik": "MAL_I_611_chmura_punktow.xyz",
+      "bajty": 459447197,
+      "probki_wierszy": 15000,
+      "wiersze_6_kolumn_proc": 100.0,
+      "kolor_w_zakresie_0_255": true,
+      "kolor_niestaly": true,
+      "srednia_rgb_probek": [
+        113.2,
+        101.2,
+        87.8
+      ],
+      "status": "spełnia"
+    },
+    "origin": "Próbkowanie powierzchni HighPoly"
+  },
+  "models": {
+    "high_poly": {
+      "file": "02_Model_Archiwalny_HighPoly/MAL_I_611_highpoly.obj",
+      "triangles": 25404139,
+      "vertices": 12703068,
+      "texture": {
+        "plik": "MAL_I_611_highpoly_u1_v1_diffuse.png",
+        "rozdzielczosc": [
+          8192,
+          8192
+        ]
+      }
+    },
+    "low_poly": {
+      "file": "03_Model_Uzytkowy_LowPoly/MAL_I_611_lowpoly.glb",
+      "file_size_mb": 18.73,
+      "triangles": 279832,
+      "textures": "BaseColor 4096² JPG + ORM 2048² + Normal 2048² (bake z HighPoly)",
+      "deviation_vs_highpoly_mm": {
+        "tol_mm": 1.0,
+        "median_mm": 0.0124,
+        "mean_mm": 0.0163,
+        "p95_mm": 0.0467,
+        "p99_mm": 0.0695,
+        "max_mm": 1.3201,
+        "within_tol_pct": 99.999,
+        "probki": 300000
+      }
+    },
+    "stl_export": {
+      "file": "04_Eksport_Geometrii/MAL_I_611_geometria.stl",
+      "format": "Binary STL",
+      "triangles": 25403639,
+      "unit": "m"
+    }
+  },
+  "scale": {
+    "unit": "m (1 jednostka = 1 metr)",
+    "scaling_method": "Wysokość wg karty katalogowej: 590,0 mm; brak kadru z przymiarem na początku sesji",
+    "scale_factor": 0.014751578819762107,
+    "dimensions_model_mm": {
+      "height_Z": 590.14,
+      "width_X": 325.54,
+      "depth_Y": 284.68
+    },
+    "dimensions_catalogue": "59 cm"
+  },
+  "interpolated_or_filled_areas": [
+    "Obszary interpolowane wymagają porównania ze zdjęciami.",
+    "Czyszczenie podstawy: {'hp_usuniete_wierzcholki': 247, 'lp_usuniete_wierzcholki': 62}",
+    "Materiał przybliżony: wood_polychrome."
+  ],
+  "warnings": [
+    "Odbiór wizualny oczekuje. Dokładność względem oryginału niepotwierdzona."
+  ],
+  "id_przebiegu": "20261212_134016_407956"
+}

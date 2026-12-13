@@ -1,0 +1,152 @@
+{
+  "inventory_number": "MAL I.31",
+  "slug": "MAL_I_31",
+  "object_name": "Matka Boska Bolesna",
+  "collection": "Rzeźba ludowa",
+  "processing_date": "2026-12-13 10:48",
+  "operator": "Przetwarzanie automatyczne: RemBG, RealityScan i Blender",
+  "method_and_equipment": {
+    "method": "SfM/MVS, maski RemBG BiRefNet",
+    "camera_model": "Canon EOS R5 C",
+    "lens": "EF100mm f/2.8L Macro IS USM",
+    "image_resolution_px": [
+      8192,
+      5464
+    ],
+    "exposure": "f/11, ISO 800",
+    "calibration_targets": [
+      "_D1A9058.jpg",
+      "_D1A9059.jpg"
+    ]
+  },
+  "photos": {
+    "source_folder": "I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.31",
+    "total_in_folder": 251,
+    "used_for_reconstruction": 241,
+    "excluded": [
+      "_D1A9058.jpg",
+      "_D1A9059.jpg"
+    ],
+    "submitted_to_alignment": 249,
+    "bottom_registered": 0,
+    "bottom_submitted": 8
+  },
+  "masks_used": true,
+  "point_cloud": {
+    "file": "01_Chmura_Punktow/MAL_I_31_chmura_punktow.xyz",
+    "format": "XYZRGB (ASCII, X Y Z R G B) – chmura kolorowa",
+    "points_count": 12000000,
+    "unit": "m",
+    "color_source": "tekstura 8K modelu HighPoly",
+    "spacing_3_regions_mm": [
+      {
+        "name": "Obszar 1: Góra obiektu",
+        "center_m": [
+          -0.08083559572696686,
+          0.004128170665353537,
+          0.40400081872940063
+        ],
+        "radius_mm": 25.0,
+        "count": 121030,
+        "median_mm": 0.0521,
+        "p95_mm": 0.109
+      },
+      {
+        "name": "Obszar 2: Część środkowa",
+        "center_m": [
+          0.06395578384399414,
+          -0.007123230025172234,
+          0.2479386329650879
+        ],
+        "radius_mm": 25.0,
+        "count": 144247,
+        "median_mm": 0.0523,
+        "p95_mm": 0.1091
+      },
+      {
+        "name": "Obszar 3: Dolna partia / podstawa",
+        "center_m": [
+          -0.03777283802628517,
+          -0.012549100443720818,
+          0.03785347566008568
+        ],
+        "radius_mm": 25.0,
+        "count": 193741,
+        "median_mm": 0.0526,
+        "p95_mm": 0.1096
+      }
+    ],
+    "kontrola_koloru": {
+      "plik": "MAL_I_31_chmura_punktow.xyz",
+      "bajty": 457805087,
+      "probki_wierszy": 15000,
+      "wiersze_6_kolumn_proc": 100.0,
+      "kolor_w_zakresie_0_255": true,
+      "kolor_niestaly": true,
+      "srednia_rgb_probek": [
+        120.7,
+        93.3,
+        72.6
+      ],
+      "status": "spełnia"
+    },
+    "origin": "Próbkowanie powierzchni HighPoly"
+  },
+  "models": {
+    "high_poly": {
+      "file": "02_Model_Archiwalny_HighPoly/MAL_I_31_highpoly.obj",
+      "triangles": 13580154,
+      "vertices": 6790079,
+      "texture": {
+        "plik": "MAL_I_31_highpoly_u1_v1_diffuse.png",
+        "rozdzielczosc": [
+          8192,
+          8192
+        ]
+      }
+    },
+    "low_poly": {
+      "file": "03_Model_Uzytkowy_LowPoly/MAL_I_31_lowpoly.glb",
+      "file_size_mb": 16.97,
+      "triangles": 279980,
+      "textures": "BaseColor 4096² JPG + ORM 2048² + Normal 2048² (bake z HighPoly)",
+      "deviation_vs_highpoly_mm": {
+        "tol_mm": 1.0,
+        "median_mm": 0.0066,
+        "mean_mm": 0.0089,
+        "p95_mm": 0.0261,
+        "p99_mm": 0.0392,
+        "max_mm": 0.1268,
+        "within_tol_pct": 100.0,
+        "probki": 300000
+      }
+    },
+    "stl_export": {
+      "file": "04_Eksport_Geometrii/MAL_I_31_geometria.stl",
+      "format": "Binary STL",
+      "triangles": 13580154,
+      "unit": "m"
+    }
+  },
+  "scale": {
+    "unit": "m (1 jednostka = 1 metr)",
+    "scaling_method": "Wysokość wg karty katalogowej: 400,0 mm; przymiar na _D1A9059.jpg: 18,5667 px/mm (kontrola)",
+    "scale_factor": 0.01964857624807847,
+    "dimensions_model_mm": {
+      "height_Z": 408.0,
+      "width_X": 161.12,
+      "depth_Y": 145.42
+    },
+    "dimensions_catalogue": "Wysokość 40 cm"
+  },
+  "interpolated_or_filled_areas": [
+    "Obszary interpolowane wymagają porównania ze zdjęciami.",
+    "Czyszczenie podstawy: {'hp_usuniete_wierzcholki': 0, 'lp_usuniete_wierzcholki': 0}",
+    "Materiał przybliżony: wood_polychrome."
+  ],
+  "warnings": [
+    "Odbiór wizualny oczekuje. Dokładność względem oryginału niepotwierdzona.",
+    "Główny komponent: 241/249 zdjęć, w tym 0/8 ujęć spodu."
+  ],
+  "id_przebiegu": "20261213_075001_903499"
+}
