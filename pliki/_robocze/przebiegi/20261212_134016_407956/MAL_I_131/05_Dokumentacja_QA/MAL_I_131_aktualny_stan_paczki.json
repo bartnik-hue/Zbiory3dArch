@@ -1,0 +1,38 @@
+{
+  "obiekt": "MAL_I_131",
+  "sygnatura": "MAL I.131",
+  "GLB_do_wydania": "MAL_I_131_lowpoly.glb",
+  "projekt_roboczy": "06_Projekt_Roboczy/MAL_I_131.rsproj (zdjęcia na I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.131)",
+  "chmura_xyz": "XYZRGB kolorowa: spełnia",
+  "geometria_obj_glb": "100.000% do 1 mm",
+  "STL_vs_OBJ_liczba_trojkatow": "zgodna",
+  "wymiary_mm": {
+    "X": 139.19,
+    "Y": 47.86,
+    "Z": 200.04
+  },
+  "high_poly": {
+    "OBJ": "MAL_I_131_highpoly.obj",
+    "trojkaty_obj": 7933318,
+    "wierzcholki_obj": 3966655
+  },
+  "eksport_STL": {
+    "MAL_I_131_geometria.stl": 7933318
+  },
+  "liczba_punktow_XYZ": 12000000,
+  "low_poly": {
+    "plik": "MAL_I_131_lowpoly.glb",
+    "bajty": 15488996,
+    "trojkaty": 279978
+  },
+  "biezace_pomiary": [
+    "Pomiary_biezace\\MAL_I_131_mapa_odchylek.png",
+    "Pomiary_biezace\\MAL_I_131_obj_glb.json",
+    "Pomiary_biezace\\MAL_I_131_xyz.json",
+    "Pomiary_biezace\\MAL_I_131_xyz.png"
+  ],
+  "ostrzezenia": [
+    "Odbiór wizualny oczekuje. Dokładność względem oryginału niepotwierdzona."
+  ],
+  "jednostka": "m"
+}

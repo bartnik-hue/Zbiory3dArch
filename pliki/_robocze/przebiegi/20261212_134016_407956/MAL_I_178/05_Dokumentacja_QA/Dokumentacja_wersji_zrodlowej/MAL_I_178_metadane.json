@@ -1,0 +1,148 @@
+{
+  "inventory_number": "MAL I.178",
+  "slug": "MAL_I_178",
+  "object_name": "Figury – Serce Jezusa i Matka Boska",
+  "collection": "Rzeźba ludowa",
+  "processing_date": "2026-12-12 23:22",
+  "operator": "Przetwarzanie automatyczne: RemBG, RealityScan i Blender",
+  "method_and_equipment": {
+    "method": "SfM/MVS, maski RemBG BiRefNet",
+    "camera_model": "Canon EOS R5 C",
+    "lens": "EF100mm f/2.8L Macro IS USM",
+    "image_resolution_px": [
+      8192,
+      5464
+    ],
+    "exposure": "f/11, ISO 800",
+    "calibration_targets": [
+      "_D1A9310.jpg",
+      "_D1A9311.jpg"
+    ]
+  },
+  "photos": {
+    "source_folder": "I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.178",
+    "total_in_folder": 240,
+    "used_for_reconstruction": 238,
+    "excluded": [
+      "_D1A9310.jpg",
+      "_D1A9311.jpg"
+    ]
+  },
+  "masks_used": true,
+  "point_cloud": {
+    "file": "01_Chmura_Punktow/MAL_I_178_chmura_punktow.xyz",
+    "format": "XYZRGB (ASCII, X Y Z R G B) – chmura kolorowa",
+    "points_count": 12000000,
+    "unit": "m",
+    "color_source": "tekstura 8K modelu HighPoly",
+    "spacing_3_regions_mm": [
+      {
+        "name": "Obszar 1: Góra obiektu",
+        "center_m": [
+          -0.07816379517316818,
+          -0.01709483191370964,
+          0.41157111525535583
+        ],
+        "radius_mm": 25.0,
+        "count": 140310,
+        "median_mm": 0.0586,
+        "p95_mm": 0.1214
+      },
+      {
+        "name": "Obszar 2: Część środkowa",
+        "center_m": [
+          -0.0630950778722763,
+          -0.006373017095029354,
+          0.24350956082344055
+        ],
+        "radius_mm": 25.0,
+        "count": 127679,
+        "median_mm": 0.0587,
+        "p95_mm": 0.1217
+      },
+      {
+        "name": "Obszar 3: Dolna partia / podstawa",
+        "center_m": [
+          -0.036267705261707306,
+          -0.0005806253757327795,
+          0.045696355402469635
+        ],
+        "radius_mm": 25.0,
+        "count": 135437,
+        "median_mm": 0.0581,
+        "p95_mm": 0.1218
+      }
+    ],
+    "kontrola_koloru": {
+      "plik": "MAL_I_178_chmura_punktow.xyz",
+      "bajty": 476491862,
+      "probki_wierszy": 15000,
+      "wiersze_6_kolumn_proc": 100.0,
+      "kolor_w_zakresie_0_255": true,
+      "kolor_niestaly": true,
+      "srednia_rgb_probek": [
+        186.1,
+        161.6,
+        132.4
+      ],
+      "status": "spełnia"
+    },
+    "origin": "Próbkowanie powierzchni HighPoly"
+  },
+  "models": {
+    "high_poly": {
+      "file": "02_Model_Archiwalny_HighPoly/MAL_I_178_highpoly.obj",
+      "triangles": 18754295,
+      "vertices": 9377267,
+      "texture": {
+        "plik": "MAL_I_178_highpoly_u1_v1_diffuse.png",
+        "rozdzielczosc": [
+          8192,
+          8192
+        ]
+      }
+    },
+    "low_poly": {
+      "file": "03_Model_Uzytkowy_LowPoly/MAL_I_178_lowpoly.glb",
+      "file_size_mb": 15.41,
+      "triangles": 279970,
+      "textures": "BaseColor 4096² JPG + ORM 2048² + Normal 2048² (bake z HighPoly)",
+      "deviation_vs_highpoly_mm": {
+        "tol_mm": 1.0,
+        "median_mm": 0.0068,
+        "mean_mm": 0.0093,
+        "p95_mm": 0.028,
+        "p99_mm": 0.0419,
+        "max_mm": 0.1985,
+        "within_tol_pct": 100.0,
+        "probki": 300000
+      }
+    },
+    "stl_export": {
+      "file": "04_Eksport_Geometrii/MAL_I_178_geometria.stl",
+      "format": "Binary STL",
+      "triangles": 18754295,
+      "unit": "m"
+    }
+  },
+  "scale": {
+    "unit": "m (1 jednostka = 1 metr)",
+    "scaling_method": "Wysokość wg karty katalogowej: 430,0 mm; przymiar na _D1A9310.jpg: 24,1545 px/mm (kontrola)",
+    "scale_factor": 0.010101704573355678,
+    "dimensions_model_mm": {
+      "height_Z": 432.42,
+      "width_X": 195.36,
+      "depth_Y": 152.15
+    },
+    "dimensions_catalogue": "43 cm"
+  },
+  "interpolated_or_filled_areas": [
+    "Obszary interpolowane wymagają porównania ze zdjęciami.",
+    "Czyszczenie podstawy: {'hp_usuniete_wierzcholki': 0, 'lp_usuniete_wierzcholki': 0}",
+    "Materiał przybliżony: ceramic_glazed."
+  ],
+  "warnings": [
+    "Odbiór wizualny oczekuje. Dokładność względem oryginału niepotwierdzona."
+  ],
+  "id_przebiegu": "20261212_134016_407956"
+}
