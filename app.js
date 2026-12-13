@@ -252,7 +252,9 @@ function utworzScene(el, o) {
       `${liczba(roz.y * 1000, 1)} × ${liczba(roz.x * 1000, 1)} × ${liczba(roz.z * 1000, 1)} mm${o.uwaga_modelu ? '' : ' · skala 1:1'}`;
   }, undefined, () => {
     const s = document.getElementById('scena-stan');
-    if (s) s.textContent = 'Nie udało się wczytać modelu (uruchom przeglądarkę przez serwer lokalny).';
+    if (s) s.textContent = location.protocol === 'file:'
+      ? 'Nie udało się wczytać modelu (uruchom przeglądarkę przez serwer lokalny).'
+      : 'Nie udało się wczytać modelu. Odśwież stronę lub spróbuj ponownie później.';
   });
 
   function rozmiar() {

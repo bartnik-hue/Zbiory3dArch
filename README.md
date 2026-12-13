@@ -7,6 +7,6 @@ Przeglądarka modeli 3D obiektów ze zbiorów Kurii Biskupiej i Muzeum Diecezjal
 Statyczna strona bez kroku budowania: `index.html`, `style.css`, `app.js` (three.js z CDN), `dane/katalog.js`, `miniatury/`.
 Uruchomienie lokalne: `python -m http.server` w tym katalogu.
 
-**Uwaga:** ścieżki modeli GLB i materiałów kontrolnych w `dane/katalog.js` wskazują na katalogi nadrzędne
-(`../MAL_I_7/...`), których nie ma w repozytorium. Do publikacji modele trzeba umieścić na serwerze obok
-przeglądarki i poprawić ścieżki w katalogu.
+Modele GLB, obrazy kontrolne i raporty jakości są w katalogu `pliki/` (ta sama struktura co w paczce roboczej).
+Lokalna kopia przeglądarki w paczce odwołuje się do tych plików przez `../`; w repozytorium ścieżki w `dane/katalog.js`
+zaczynają się od `pliki/`. Plik `.nojekyll` jest potrzebny, bo GitHub Pages pomija bez niego katalogi zaczynające się od `_` (np. `pliki/_robocze`).

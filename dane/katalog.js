@@ -18,7 +18,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
    "miniatura": "miniatury/MAL_I_7.jpg",
-   "model": "../MAL_I_7/03_Model_Uzytkowy_LowPoly/MAL_I_7_lowpoly.glb",
+   "model": "pliki/MAL_I_7/03_Model_Uzytkowy_LowPoly/MAL_I_7_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-11",
     "wymiary_model_mm": {
@@ -101,22 +101,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../MAL_I_7/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_7_mapa_odchylek.png",
+      "src": "pliki/MAL_I_7/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_7_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../MAL_I_7/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_7_xyz.png",
+      "src": "pliki/MAL_I_7/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_7_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../MAL_I_7/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/MAL_I_7/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../MAL_I_7/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_7_raport_QA_i_metadane.html",
-     "metadane": "../MAL_I_7/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_7_metadane.json",
-     "stan": "../MAL_I_7/05_Dokumentacja_QA/MAL_I_7_aktualny_stan_paczki.json"
+     "raport": "pliki/MAL_I_7/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_7_raport_QA_i_metadane.html",
+     "metadane": "pliki/MAL_I_7/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_7_metadane.json",
+     "stan": "pliki/MAL_I_7/05_Dokumentacja_QA/MAL_I_7_aktualny_stan_paczki.json"
     }
    }
   },
@@ -137,7 +137,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe uszczerbki szkliwa na uszach.",
    "miniatura": "miniatury/MAL_I_16.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_16_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_16_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-11",
     "wymiary_model_mm": {
@@ -211,25 +211,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_16_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_16_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../MAL_I_16/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_16_xyz.png",
+      "src": "pliki/MAL_I_16/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_16_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../MAL_I_16/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_16_raport_QA_i_metadane.html",
-     "metadane": "../MAL_I_16/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_16_metadane.json",
-     "stan": "../MAL_I_16/05_Dokumentacja_QA/MAL_I_16_aktualny_stan_paczki.json"
+     "raport": "pliki/MAL_I_16/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_16_raport_QA_i_metadane.html",
+     "metadane": "pliki/MAL_I_16/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_16_metadane.json",
+     "stan": "pliki/MAL_I_16/05_Dokumentacja_QA/MAL_I_16_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A0374.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_16.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_16.json"
     }
    },
    "wersja_robocza": true,
@@ -252,7 +252,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dobry. Liczne odpryski szkliwa.",
    "miniatura": "miniatury/MAL_I_17.jpg",
-   "model": "../MAL_I_17/03_Model_Uzytkowy_LowPoly/MAL_I_17_lowpoly.glb",
+   "model": "pliki/MAL_I_17/03_Model_Uzytkowy_LowPoly/MAL_I_17_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -335,22 +335,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../MAL_I_17/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_17_mapa_odchylek.png",
+      "src": "pliki/MAL_I_17/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_17_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../MAL_I_17/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_17_xyz.png",
+      "src": "pliki/MAL_I_17/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_17_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../MAL_I_17/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/MAL_I_17/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../MAL_I_17/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_17_raport_QA_i_metadane.html",
-     "metadane": "../MAL_I_17/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_17_metadane.json",
-     "stan": "../MAL_I_17/05_Dokumentacja_QA/MAL_I_17_aktualny_stan_paczki.json"
+     "raport": "pliki/MAL_I_17/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_17_raport_QA_i_metadane.html",
+     "metadane": "pliki/MAL_I_17/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_17_metadane.json",
+     "stan": "pliki/MAL_I_17/05_Dokumentacja_QA/MAL_I_17_aktualny_stan_paczki.json"
     }
    }
   },
@@ -371,7 +371,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dobry +. Liczne odpryski szkliwa na stopie.",
    "miniatura": "miniatury/MAL_I_18.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_18_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_18_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -445,25 +445,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_18_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_18_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_093533_642056/MAL_I_18/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_18_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_093533_642056/MAL_I_18/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_18_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_093533_642056/MAL_I_18/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_18_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_093533_642056/MAL_I_18/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_18_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_093533_642056/MAL_I_18/05_Dokumentacja_QA/MAL_I_18_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_093533_642056/MAL_I_18/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_18_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_093533_642056/MAL_I_18/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_18_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_093533_642056/MAL_I_18/05_Dokumentacja_QA/MAL_I_18_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": null,
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_18.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_18.json"
     }
    },
    "uwaga_modelu": "Usunięto zdublowane fragmenty skanu spod stopy. Model przeskalowano jednolicie do wysokości 197 mm z karty. Spód zastąpiono neutralnym uzupełnieniem, ponieważ nie ma potwierdzonego zdjęcia spodu. Szerokość modelu wynosi 115 mm po zaokrągleniu. Porównanie ze zdjęciami z przymiarem nie potwierdziło średnicy 140 mm z karty; skala GLB pozostała bez zmian.",
@@ -486,7 +486,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dobry +. Liczne drobne ubytki szkliwa na całej powierzchni wazonu.",
    "miniatura": "miniatury/MAL_I_19.jpg",
-   "model": "../_robocze/korekta_partia_1257/MAL_I_19_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_partia_1257/MAL_I_19_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -560,25 +560,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_partia_1257/MAL_I_19_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_partia_1257/MAL_I_19_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_093533_642056/MAL_I_19/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_19_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_093533_642056/MAL_I_19/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_19_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_093533_642056/MAL_I_19/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_19_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_093533_642056/MAL_I_19/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_19_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_093533_642056/MAL_I_19/05_Dokumentacja_QA/MAL_I_19_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_093533_642056/MAL_I_19/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_19_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_093533_642056/MAL_I_19/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_19_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_093533_642056/MAL_I_19/05_Dokumentacja_QA/MAL_I_19_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A2445.jpg",
      "srednica_mm": 77.4,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_partia_1257/MAL_I_19.json"
+     "metadane": "pliki/_robocze/korekta_partia_1257/MAL_I_19.json"
     }
    },
    "uwaga_modelu": "Usunięto pozostałości obrotnicy przy stopie. Płaskie dno uzupełniono z fotografii obiektu, wraz z etykietą. Dopasowanie jest przybliżone.",
@@ -601,7 +601,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe odpryski szkliwa na stopie i na wylewie wazonu.",
    "miniatura": "miniatury/MAL_I_20.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_20_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_20_lowpoly_korekta_dna.glb",
    "pomiary": {
     "wymiary_model_mm": {
      "wysokosc": 185.418,
@@ -618,11 +618,11 @@ window.KATALOG = {
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_20.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_20.json"
     },
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_20_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_20_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      }
     ]
@@ -647,7 +647,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dostateczny+. Powierzchnia porowata sprawia wrażenie brudnej, pory szkliwa szare. Wylew uszczerbiony na szer. 3 cm, ubytek szkliwa na stopie.",
    "miniatura": "miniatury/MAL_I_21.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_21_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_21_lowpoly_korekta_dna.glb",
    "pomiary": {
     "wymiary_model_mm": {
      "wysokosc": 175.053,
@@ -664,11 +664,11 @@ window.KATALOG = {
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_21.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_21.json"
     },
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_21_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_21_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      }
     ]
@@ -693,7 +693,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe odpryski szkliwa na stopie.",
    "miniatura": "miniatury/MAL_I_22.jpg",
-   "model": "../_robocze/korekta_dna_22_23/MAL_I_22_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_dna_22_23/MAL_I_22_lowpoly_korekta_dna.glb",
    "pomiary": {
     "wymiary_model_mm": {
      "wysokosc": 154.442,
@@ -710,11 +710,11 @@ window.KATALOG = {
      "srednica_mm": 86.251,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_dna_22_23/MAL_I_22.json"
+     "metadane": "pliki/_robocze/korekta_dna_22_23/MAL_I_22.json"
     },
     "obrazy": [
      {
-      "src": "../_robocze/korekta_dna_22_23/MAL_I_22_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_dna_22_23/MAL_I_22_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      }
     ]
@@ -739,7 +739,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Dobry+ . Stopa przybrudzona",
    "miniatura": "miniatury/MAL_I_23.jpg",
-   "model": "../_robocze/korekta_178_23/MAL_I_23_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_178_23/MAL_I_23_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -813,25 +813,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_178_23/MAL_I_23_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_178_23/MAL_I_23_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_23/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_23_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_23/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_23_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_23/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_23_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_23/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_23_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_23/05_Dokumentacja_QA/MAL_I_23_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_23/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_23_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_23/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_23_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_23/05_Dokumentacja_QA/MAL_I_23_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A3232.jpg",
      "srednica_mm": 84.385,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_178_23/MAL_I_23.json"
+     "metadane": "pliki/_robocze/korekta_178_23/MAL_I_23.json"
     }
    },
    "uwaga_modelu": "Dno uzupełnione z pojedynczego zdjęcia. Styk z zachowaną stopą wyrównano i dopasowano kolorystycznie. Geometria uzupełnienia jest przybliżona.",
@@ -854,7 +854,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe przetarcia szkliwa na brzegu kubeczka,",
    "miniatura": "miniatury/MAL_I_24.jpg",
-   "model": "../_robocze/korekta_partia_1257/MAL_I_24_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_partia_1257/MAL_I_24_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -928,25 +928,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_partia_1257/MAL_I_24_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_partia_1257/MAL_I_24_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_24/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_24_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_24/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_24_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_24/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_24_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_24/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_24_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_24/05_Dokumentacja_QA/MAL_I_24_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_24/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_24_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_24/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_24_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_24/05_Dokumentacja_QA/MAL_I_24_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A3594.jpg",
      "srednica_mm": 76.2,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_partia_1257/MAL_I_24.json"
+     "metadane": "pliki/_robocze/korekta_partia_1257/MAL_I_24.json"
     }
    },
    "uwaga_modelu": "Ustawiono pionowo i usunięto pozostałości obrotnicy. Zachowano pierścieniową stopę; wklęsłość dna i dopasowanie fotografii są przybliżone.",
@@ -969,7 +969,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry -. Odpryski szkliwa na skraju stopy.",
    "miniatura": "miniatury/MAL_I_25.jpg",
-   "model": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_25/03_Model_Uzytkowy_LowPoly/MAL_I_25_lowpoly.glb",
+   "model": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_25/03_Model_Uzytkowy_LowPoly/MAL_I_25_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -1052,22 +1052,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_25_mapa_odchylek.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_25_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_25_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_25_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_25_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_25_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/MAL_I_25_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_25_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_25_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_25/05_Dokumentacja_QA/MAL_I_25_aktualny_stan_paczki.json"
     }
    },
    "uwaga_modelu": "Model zaakceptowany do prezentacji. Szerokość modelu wynosi 105,19 mm, a w karcie obiektu podano 120 mm. Rozbieżność pozostaje do weryfikacji."
@@ -1089,7 +1089,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry -, w jednym miejscu wyszczerbiony wylew.",
    "miniatura": "miniatury/MAL_I_26.jpg",
-   "model": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_26/03_Model_Uzytkowy_LowPoly/MAL_I_26_lowpoly.glb",
+   "model": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_26/03_Model_Uzytkowy_LowPoly/MAL_I_26_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -1172,22 +1172,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_26_mapa_odchylek.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_26_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_26_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_26_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_26_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_26_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/MAL_I_26_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_26_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_26_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_26/05_Dokumentacja_QA/MAL_I_26_aktualny_stan_paczki.json"
     }
    },
    "uwaga_modelu": "Spód jest widoczny. Szerokość modelu wynosi 144,01 mm, a w karcie podano 155 mm. Pomiar wymaga weryfikacji.",
@@ -1210,7 +1210,7 @@ window.KATALOG = {
    "historia": null,
    "stan": null,
    "miniatura": "miniatury/MAL_I_31.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_31_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_31_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -1284,25 +1284,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_31_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_31_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_31/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_31_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_31/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_31_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_31/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_31_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_31/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_31_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_31/05_Dokumentacja_QA/MAL_I_31_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_31/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_31_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_31/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_31_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_31/05_Dokumentacja_QA/MAL_I_31_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A9308.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_31.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_31.json"
     }
    },
    "uwaga_modelu": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
@@ -1325,7 +1325,7 @@ window.KATALOG = {
    "historia": null,
    "stan": "Brak obu przedramion i korony na głowie.",
    "miniatura": "miniatury/MAL_I_32.jpg",
-   "model": "../_robocze/korekta_partia_1257/MAL_I_32_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_partia_1257/MAL_I_32_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -1399,25 +1399,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_partia_1257/MAL_I_32_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_partia_1257/MAL_I_32_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_32/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_32_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_32/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_32_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_32/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_32_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_32/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_32_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_32/05_Dokumentacja_QA/MAL_I_32_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_32/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_32_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_32/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_32_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_32/05_Dokumentacja_QA/MAL_I_32_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A7869.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_partia_1257/MAL_I_32.json"
+     "metadane": "pliki/_robocze/korekta_partia_1257/MAL_I_32.json"
     }
    },
    "uwaga_modelu": "Usunięto resztki obrotnicy przy podstawie i zachowano napisy na cokole. Dopasowanie fotografii spodu jest przybliżone.",
@@ -1440,7 +1440,7 @@ window.KATALOG = {
    "historia": null,
    "stan": null,
    "miniatura": "miniatury/MAL_I_33.jpg",
-   "model": "../_robocze/korekta_23_33_36/MAL_I_33_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_23_33_36/MAL_I_33_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -1514,25 +1514,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_23_33_36/MAL_I_33_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_23_33_36/MAL_I_33_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_33/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_33_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_33/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_33_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_33/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_33_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_33/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_33_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_33/05_Dokumentacja_QA/MAL_I_33_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_33/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_33_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_33/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_33_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_33/05_Dokumentacja_QA/MAL_I_33_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A8440.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_23_33_36/MAL_I_33.json"
+     "metadane": "pliki/_robocze/korekta_23_33_36/MAL_I_33.json"
     }
    },
    "uwaga_modelu": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Ubytek pod lewą stopą wypełniono przybliżoną powierzchnią. Tekstura spodu pochodzi z jednego zdjęcia.",
@@ -1555,7 +1555,7 @@ window.KATALOG = {
    "historia": null,
    "stan": "Brak obu przedramion, uszkodzona lewa noga.",
    "miniatura": "miniatury/MAL_I_36.jpg",
-   "model": "../_robocze/korekta_23_33_36/MAL_I_36_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_23_33_36/MAL_I_36_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -1629,25 +1629,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_23_33_36/MAL_I_36_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_23_33_36/MAL_I_36_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_36/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_36_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_36/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_36_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_36/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_36_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_36/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_36_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_36/05_Dokumentacja_QA/MAL_I_36_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_36/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_36_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_36/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_36_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_36/05_Dokumentacja_QA/MAL_I_36_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A8129.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_23_33_36/MAL_I_36.json"
+     "metadane": "pliki/_robocze/korekta_23_33_36/MAL_I_36.json"
     }
    },
    "uwaga_modelu": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Domknięcie podstawy jest przybliżone i otrzymało teksturę z jednego zdjęcia.",
@@ -1670,7 +1670,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Przetarcia szkliwa przy wylewie.",
    "miniatura": "miniatury/MAL_I_44.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_44_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_44_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -1744,25 +1744,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_44_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_44_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_44/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_44_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_44/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_44_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_44/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_44_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_44/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_44_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_44/05_Dokumentacja_QA/MAL_I_44_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_44/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_44_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_44/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_44_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_44/05_Dokumentacja_QA/MAL_I_44_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A1177.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_44.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_44.json"
     }
    },
    "uwaga_modelu": "Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
@@ -1785,7 +1785,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
    "miniatura": "miniatury/MAL_I_47.jpg",
-   "model": "../_robocze/korekta_partia_1257/MAL_I_47_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_partia_1257/MAL_I_47_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -1859,25 +1859,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_partia_1257/MAL_I_47_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_partia_1257/MAL_I_47_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_47/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_47_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_47/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_47_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_47/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_47_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_47/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_47_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_47/05_Dokumentacja_QA/MAL_I_47_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_47/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_47_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_47/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_47_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_47/05_Dokumentacja_QA/MAL_I_47_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A5011.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_partia_1257/MAL_I_47.json"
+     "metadane": "pliki/_robocze/korekta_partia_1257/MAL_I_47.json"
     }
    },
    "uwaga_modelu": "Uzupełniono otwór w bocznej części prawej tylnej nóżki. Uzupełnienie oparto na krawędzi zachowanej siatki i zdjęciach; kształt i kolor w miejscu ubytku są przybliżone. Zachowano dekorację i sygnaturę na brzuchu.",
@@ -1900,7 +1900,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry. Wazonik ma te same cechy stylowe jak nr 47, wskazuje to na K. Woźniaka.",
    "miniatura": "miniatury/MAL_I_48.jpg",
-   "model": "../_robocze/korekta_partia_1257/MAL_I_48_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_partia_1257/MAL_I_48_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -1974,25 +1974,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_partia_1257/MAL_I_48_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_partia_1257/MAL_I_48_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_48/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_48_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_48/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_48_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_48/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_48_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_48/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_48_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_48/05_Dokumentacja_QA/MAL_I_48_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_48/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_48_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_48/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_48_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_48/05_Dokumentacja_QA/MAL_I_48_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A5294.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_partia_1257/MAL_I_48.json"
+     "metadane": "pliki/_robocze/korekta_partia_1257/MAL_I_48.json"
     }
    },
    "uwaga_modelu": "Obrócono i ustawiono obiekt na czterech nóżkach. Usunięto fragmenty obrotnicy; powierzchnie podparcia nóżek domknięto orientacyjnie według zdjęć.",
@@ -2015,7 +2015,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe przetarcia otoku talerzyka.",
    "miniatura": "miniatury/MAL_I_93.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_93_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_93_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -2089,25 +2089,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_93_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_93_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_93_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_93_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_93_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_93_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/MAL_I_93_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_93_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_93_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_93/05_Dokumentacja_QA/MAL_I_93_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A7519.jpg",
      "srednica_mm": null,
      "zdobiona_strona": true,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_93.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_93.json"
     }
    },
    "uwaga_modelu": "Zdobioną stronę odtworzono z fotografii. Kształt misy dopasowano do zachowanej krawędzi. Spód pochodzi z rekonstrukcji. Geometria uzupełnienia jest przybliżona.",
@@ -2130,7 +2130,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
    "miniatura": "miniatury/MAL_I_102.jpg",
-   "model": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_102/03_Model_Uzytkowy_LowPoly/MAL_I_102_lowpoly.glb",
+   "model": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_102/03_Model_Uzytkowy_LowPoly/MAL_I_102_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -2213,22 +2213,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_102_mapa_odchylek.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_102_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_102_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_102_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_102_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_102_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/MAL_I_102_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_102_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_102_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_102/05_Dokumentacja_QA/MAL_I_102_aktualny_stan_paczki.json"
     }
    },
    "uwaga_modelu": ""
@@ -2250,7 +2250,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
    "miniatura": "miniatury/MAL_I_103.jpg",
-   "model": "../_robocze/korekta_I103/MAL_I_103_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_I103/MAL_I_103_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -2324,25 +2324,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_I103/MAL_I_103_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_I103/MAL_I_103_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_103/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_103_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_103/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_103_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_103/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_103_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_103/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_103_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_103/05_Dokumentacja_QA/MAL_I_103_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_103/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_103_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_103/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_103_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_103/05_Dokumentacja_QA/MAL_I_103_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A5540.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_I103/MAL_I_103.json"
+     "metadane": "pliki/_robocze/korekta_I103/MAL_I_103.json"
     }
    },
    "uwaga_modelu": "Usunięto przerysowaną fałdę przy krawędzi etykiety 103. Fragment siatki pod etykietą uzupełniono miejscowo na podstawie zachowanego kształtu i zdjęcia.",
@@ -2365,7 +2365,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
    "miniatura": "miniatury/MAL_I_128.jpg",
-   "model": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_128/03_Model_Uzytkowy_LowPoly/MAL_I_128_lowpoly.glb",
+   "model": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_128/03_Model_Uzytkowy_LowPoly/MAL_I_128_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -2448,22 +2448,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_128_mapa_odchylek.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_128_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_128_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_128_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_128_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_128_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/MAL_I_128_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_128_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_128_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_128/05_Dokumentacja_QA/MAL_I_128_aktualny_stan_paczki.json"
     }
    },
    "uwaga_modelu": "Na renderze spodu numer na etykiecie jest słabiej czytelny niż na fotografii."
@@ -2485,7 +2485,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
    "miniatura": "miniatury/MAL_I_130.jpg",
-   "model": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_130/03_Model_Uzytkowy_LowPoly/MAL_I_130_lowpoly.glb",
+   "model": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_130/03_Model_Uzytkowy_LowPoly/MAL_I_130_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -2568,22 +2568,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_130_mapa_odchylek.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_130_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_130_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_130_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_130_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_130_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/MAL_I_130_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_130_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_130_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_130/05_Dokumentacja_QA/MAL_I_130_aktualny_stan_paczki.json"
     }
    },
    "uwaga_modelu": ""
@@ -2605,7 +2605,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-, lewe małe ucho z dziurka sklejone.",
    "miniatura": "miniatury/MAL_I_131.jpg",
-   "model": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_131/03_Model_Uzytkowy_LowPoly/MAL_I_131_lowpoly.glb",
+   "model": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_131/03_Model_Uzytkowy_LowPoly/MAL_I_131_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -2688,22 +2688,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_131_mapa_odchylek.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_131_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_131_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_131_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_131_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_131_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/MAL_I_131_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_131_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_131_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_131/05_Dokumentacja_QA/MAL_I_131_aktualny_stan_paczki.json"
     }
    },
    "uwaga_modelu": ""
@@ -2725,7 +2725,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
    "miniatura": "miniatury/MAL_I_132.jpg",
-   "model": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_132/03_Model_Uzytkowy_LowPoly/MAL_I_132_lowpoly.glb",
+   "model": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_132/03_Model_Uzytkowy_LowPoly/MAL_I_132_lowpoly.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -2808,22 +2808,22 @@ window.KATALOG = {
     },
     "obrazy": [
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_132_mapa_odchylek.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_132_mapa_odchylek.png",
       "opis": "Mapa odchyłki modelu użytkowego"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_132_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_132_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/assets/glb_overview_bottom.png",
       "opis": "Spód obiektu (model użytkowy)"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_132_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_132_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/MAL_I_132_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_132_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_132_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_132/05_Dokumentacja_QA/MAL_I_132_aktualny_stan_paczki.json"
     }
    },
    "uwaga_modelu": ""
@@ -2845,7 +2845,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry.",
    "miniatura": "miniatury/MAL_I_133.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_133_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_133_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-13",
     "wymiary_model_mm": {
@@ -2919,25 +2919,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_133_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_133_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_133/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_133_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_133/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_133_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_133/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_133_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_133/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_133_metadane.json",
-     "stan": "../_robocze/przebiegi/20261213_075001_903499/MAL_I_133/05_Dokumentacja_QA/MAL_I_133_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_133/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_133_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_133/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_133_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261213_075001_903499/MAL_I_133/05_Dokumentacja_QA/MAL_I_133_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A4194.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_133.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_133.json"
     }
    },
    "uwaga_modelu": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
@@ -2960,7 +2960,7 @@ window.KATALOG = {
    "historia": null,
    "stan": "Brak dłoni u Matki Boskiej.",
    "miniatura": "miniatury/MAL_I_178.jpg",
-   "model": "../_robocze/korekta_178_23/MAL_I_178_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_178_23/MAL_I_178_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -3034,25 +3034,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_178_23/MAL_I_178_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_178_23/MAL_I_178_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_178_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_178_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_178_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_178_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/MAL_I_178_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_178_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_178_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_178/05_Dokumentacja_QA/MAL_I_178_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A9549.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": true,
-     "metadane": "../_robocze/korekta_178_23/MAL_I_178.json"
+     "metadane": "pliki/_robocze/korekta_178_23/MAL_I_178.json"
     }
    },
    "uwaga_modelu": "Figurę ustawiono pionowo i usunięto pozostałości skanu. Otwór pozostaje bez dna. Dolną krawędź i widoczną część wnętrza odtworzono w przybliżeniu według zdjęć.",
@@ -3075,7 +3075,7 @@ window.KATALOG = {
    "historia": null,
    "stan": "Brak obu rąk.",
    "miniatura": "miniatury/MAL_I_292.jpg",
-   "model": "../_robocze/korekta_partia_1257/MAL_I_292_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/korekta_partia_1257/MAL_I_292_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -3149,25 +3149,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/korekta_partia_1257/MAL_I_292_porownanie.jpg",
+      "src": "pliki/_robocze/korekta_partia_1257/MAL_I_292_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_292/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_292_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_292/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_292_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_292/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_292_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_292/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_292_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_292/05_Dokumentacja_QA/MAL_I_292_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_292/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_292_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_292/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_292_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_292/05_Dokumentacja_QA/MAL_I_292_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": null,
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/korekta_partia_1257/MAL_I_292.json"
+     "metadane": "pliki/_robocze/korekta_partia_1257/MAL_I_292.json"
     }
    },
    "uwaga_modelu": "Usunięto biały fragment podestu przy krawędzi. Spód ma lokalne neutralne uzupełnienie; jego powierzchnia nie jest udokumentowana zdjęciem.",
@@ -3190,7 +3190,7 @@ window.KATALOG = {
    "historia": null,
    "stan": "Ślady pożaru. Brak rąk. Polichromia i złocenia niemal w całości zniszczone.",
    "miniatura": "miniatury/MAL_I_611.jpg",
-   "model": "../_robocze/naprawy_partia_1213/MAL_I_611_lowpoly_korekta_dna.glb",
+   "model": "pliki/_robocze/naprawy_partia_1213/MAL_I_611_lowpoly_korekta_dna.glb",
    "pomiary": {
     "data_opracowania": "2026-12-12",
     "wymiary_model_mm": {
@@ -3264,25 +3264,25 @@ window.KATALOG = {
     "odchylka": null,
     "obrazy": [
      {
-      "src": "../_robocze/naprawy_partia_1213/MAL_I_611_porownanie.jpg",
+      "src": "pliki/_robocze/naprawy_partia_1213/MAL_I_611_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
      },
      {
-      "src": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_611/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_611_xyz.png",
+      "src": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_611/05_Dokumentacja_QA/Pomiary_biezace/MAL_I_611_xyz.png",
       "opis": "Kontrola barwy chmury XYZRGB"
      }
     ],
     "pliki": {
-     "raport": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_611/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_611_raport_QA_i_metadane.html",
-     "metadane": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_611/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_611_metadane.json",
-     "stan": "../_robocze/przebiegi/20261212_134016_407956/MAL_I_611/05_Dokumentacja_QA/MAL_I_611_aktualny_stan_paczki.json"
+     "raport": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_611/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_611_raport_QA_i_metadane.html",
+     "metadane": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_611/05_Dokumentacja_QA/Dokumentacja_wersji_zrodlowej/MAL_I_611_metadane.json",
+     "stan": "pliki/_robocze/przebiegi/20261212_134016_407956/MAL_I_611/05_Dokumentacja_QA/MAL_I_611_aktualny_stan_paczki.json"
     },
     "korekta": {
      "zdjecie": "_D1A9054.jpg",
      "srednica_mm": null,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "../_robocze/naprawy_partia_1213/MAL_I_611.json"
+     "metadane": "pliki/_robocze/naprawy_partia_1213/MAL_I_611.json"
     }
    },
    "uwaga_modelu": "Usunięto resztki obrotnicy pod obiektem. Spód odtworzono orientacyjnie z fotografii; obrys i dopasowanie tekstury wymagają oględzin.",
