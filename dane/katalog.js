@@ -1935,8 +1935,8 @@ window.KATALOG = {
    "uwaga_modelu": "Uzupełniono otwór w bocznej części prawej tylnej nóżki. Uzupełnienie oparto na krawędzi zachowanej siatki i zdjęciach; kształt i kolor w miejscu ubytku są przybliżone. Zachowano dekorację i sygnaturę na brzuchu.",
    "wersja_robocza": true,
    "highpoly_bez_stolu": {
-    "trojkaty": 12499735,
-    "spod": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_2.jpg"
+    "trojkaty": 12498849,
+    "spod": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_2.jpg?v=nozki-r2"
    }
   },
   {

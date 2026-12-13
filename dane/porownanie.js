@@ -343,12 +343,12 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_1.jpg?v=nozki-r2",
         "lowpoly": "porownanie-rendery/MAL_I_47_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_47_highpoly_bez_stolu_2.jpg?v=nozki-r2",
         "lowpoly": "porownanie-rendery/MAL_I_47_lowpoly_2.jpg"
       }
     ],
