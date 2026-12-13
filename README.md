@@ -9,4 +9,4 @@ Uruchomienie lokalne: `python -m http.server` w tym katalogu.
 
 Modele GLB, obrazy kontrolne i raporty jakości są w katalogu `pliki/` (ta sama struktura co w paczce roboczej).
 Lokalna kopia przeglądarki w paczce odwołuje się do tych plików przez `../`; w repozytorium ścieżki w `dane/katalog.js`
-zaczynają się od `pliki/`. Plik `.nojekyll` jest potrzebny, bo GitHub Pages pomija bez niego katalogi zaczynające się od `_` (np. `pliki/_robocze`).
+zaczynają się od `pliki/`. Katalog roboczy `_robocze` nazywa się tu `pliki/robocze`, bo GitHub Pages nie publikuje katalogów zaczynających się od `_`.
