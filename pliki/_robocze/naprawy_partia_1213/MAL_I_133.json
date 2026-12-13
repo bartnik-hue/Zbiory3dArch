@@ -1,0 +1,15 @@
+{
+  "plik": "MAL_I_133_lowpoly_korekta_dna.glb",
+  "sha256": "020ae2ba919b6636dfb4a22be66fbaa7b5e0774ca35d273008f09b0d0ccaf7c2",
+  "zrodlo": "_robocze/przebiegi/20261213_075001_903499/MAL_I_133/03_Model_Uzytkowy_LowPoly/MAL_I_133_lowpoly.glb",
+  "fotografia_dna": "_D1A4194.jpg",
+  "wymiary_mm": [
+    100.043,
+    84.982,
+    144.967
+  ],
+  "trojkaty": 280416,
+  "bajty": 16129156,
+  "uwaga": "Ustawiono pionowo. Usunięto pozostałości skanu pod podstawą. Widok dna uzupełniono z fotografii, a jej dopasowanie jest przybliżone.",
+  "lokalna_korekta": true
+}

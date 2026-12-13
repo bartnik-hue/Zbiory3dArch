@@ -1,0 +1,18 @@
+{
+  "plik": "MAL_I_24_lowpoly_korekta_dna.glb",
+  "sha256": "1e63aabbac41a2d239a84839b8d1f33bd544bfdb732efb3597988cb9a55db610",
+  "zrodlo": "_robocze/przebiegi/20261213_075001_903499/MAL_I_24/03_Model_Uzytkowy_LowPoly/MAL_I_24_lowpoly.glb",
+  "fotografia_dna": "_D1A3594.jpg",
+  "wymiary_mm": [
+    93.286,
+    92.234,
+    92.337
+  ],
+  "trojkaty": 278012,
+  "bajty": 16615436,
+  "uwaga": "Ustawiono pionowo i usunięto pozostałości obrotnicy. Zachowano pierścieniową stopę; wklęsłość dna i dopasowanie fotografii są przybliżone.",
+  "lokalna_korekta": true,
+  "wklesla_podstawa": true,
+  "srednica_dna_mm": 76.2,
+  "poprzednia_wersja": "_robocze/przebiegi/20261213_075001_903499/MAL_I_24/03_Model_Uzytkowy_LowPoly/MAL_I_24_lowpoly.glb"
+}

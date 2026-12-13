@@ -1,0 +1,18 @@
+{
+  "plik": "MAL_I_47_lowpoly_korekta_dna.glb",
+  "sha256": "fcdbbbe19aba99bd9f3d52a592ded37535ea0ed2484d024c941bcf3618912e70",
+  "zrodlo": "_robocze/przebiegi/20261213_075001_903499/MAL_I_47/03_Model_Uzytkowy_LowPoly/MAL_I_47_lowpoly.glb",
+  "fotografia_dna": "_D1A5011.jpg",
+  "wymiary_mm": [
+    155.067,
+    92.975,
+    199.886
+  ],
+  "trojkaty": 280398,
+  "bajty": 16479492,
+  "uwaga": "Uzupełniono otwór w bocznej części prawej tylnej nóżki. Uzupełnienie oparto na krawędzi zachowanej siatki i zdjęciach; kształt i kolor w miejscu ubytku są przybliżone. Zachowano dekorację i sygnaturę na brzuchu.",
+  "lokalna_korekta": true,
+  "plaszczyzny_podparcia": 4,
+  "uzupelnienie_nogi": true,
+  "poprzednia_wersja": "_robocze/naprawy_partia_1213/MAL_I_47_lowpoly_korekta_dna.glb"
+}

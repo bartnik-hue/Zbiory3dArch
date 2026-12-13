@@ -1,0 +1,17 @@
+{
+  "plik": "MAL_I_48_lowpoly_korekta_dna.glb",
+  "sha256": "31df1be0f28d912ed995fd6960bdcd553a7508646c1334e98fefe3e79bb527a2",
+  "zrodlo": "_robocze/przebiegi/20261213_075001_903499/MAL_I_48/03_Model_Uzytkowy_LowPoly/MAL_I_48_lowpoly.glb",
+  "fotografia_dna": "_D1A5294.jpg",
+  "wymiary_mm": [
+    236.907,
+    128.792,
+    296.147
+  ],
+  "trojkaty": 277600,
+  "bajty": 16685140,
+  "uwaga": "Obrócono i ustawiono obiekt na czterech nóżkach. Usunięto fragmenty obrotnicy; powierzchnie podparcia nóżek domknięto orientacyjnie według zdjęć.",
+  "lokalna_korekta": true,
+  "plaszczyzny_podparcia": 4,
+  "poprzednia_wersja": "_robocze/przebiegi/20261213_075001_903499/MAL_I_48/03_Model_Uzytkowy_LowPoly/MAL_I_48_lowpoly.glb"
+}

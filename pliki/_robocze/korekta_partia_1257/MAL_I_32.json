@@ -1,0 +1,16 @@
+{
+  "plik": "MAL_I_32_lowpoly_korekta_dna.glb",
+  "sha256": "354a16c05630df93a475442fd2d2fa3f79c281c0ff99adf847b09cef7dd22119",
+  "zrodlo": "_robocze/przebiegi/20261213_075001_903499/MAL_I_32/03_Model_Uzytkowy_LowPoly/MAL_I_32_lowpoly.glb",
+  "fotografia_dna": "_D1A7869.jpg",
+  "wymiary_mm": [
+    113.235,
+    83.581,
+    362.149
+  ],
+  "trojkaty": 274364,
+  "bajty": 16758832,
+  "uwaga": "Usunięto resztki obrotnicy przy podstawie i zachowano napisy na cokole. Dopasowanie fotografii spodu jest przybliżone.",
+  "lokalna_korekta": true,
+  "poprzednia_wersja": "_robocze/naprawy_partia_1213/MAL_I_32_lowpoly_korekta_dna.glb"
+}

@@ -1,0 +1,16 @@
+{
+  "plik": "MAL_I_16_lowpoly_korekta_dna.glb",
+  "sha256": "49bb61876877eb24287296df6d95696b6e97b93d084b6bd8d1d616ca6ec40f6b",
+  "zrodlo": "MAL_I_16/03_Model_Uzytkowy_LowPoly/MAL_I_16_lowpoly.glb",
+  "fotografia_dna": "_D1A0374.jpg",
+  "wymiary_mm": [
+    131.391,
+    84.221,
+    214.31
+  ],
+  "trojkaty": 290076,
+  "bajty": 15888252,
+  "uwaga": "Oczyszczono dolną krawędź i zachowano wklęsłą podstawę. Profil wnęki i jej głębokość są przybliżone na podstawie zdjęcia.",
+  "lokalna_korekta": true,
+  "wklesla_podstawa": true
+}

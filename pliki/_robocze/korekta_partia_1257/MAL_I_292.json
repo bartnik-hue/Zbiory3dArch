@@ -1,0 +1,17 @@
+{
+  "plik": "MAL_I_292_lowpoly_korekta_dna.glb",
+  "sha256": "a3a0ff7dc2ed7fa741a76aff67444eb080f8f741da073c2b5b64eb32b90ff30b",
+  "zrodlo": "_robocze/przebiegi/20261212_134016_407956/MAL_I_292/03_Model_Uzytkowy_LowPoly/MAL_I_292_lowpoly.glb",
+  "fotografia_dna": null,
+  "wymiary_mm": [
+    284.552,
+    176.427,
+    447.155
+  ],
+  "trojkaty": 262626,
+  "bajty": 19187896,
+  "uwaga": "Usunięto biały fragment podestu przy krawędzi. Spód ma lokalne neutralne uzupełnienie; jego powierzchnia nie jest udokumentowana zdjęciem.",
+  "lokalna_korekta": true,
+  "uzupelnienie_podstawy": true,
+  "poprzednia_wersja": "_robocze/naprawy_partia_1213/MAL_I_292_lowpoly_korekta_dna.glb"
+}

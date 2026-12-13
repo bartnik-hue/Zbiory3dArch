@@ -1,0 +1,18 @@
+{
+  "plik": "MAL_I_19_lowpoly_korekta_dna.glb",
+  "sha256": "643d75e059f18cf2cdf838bb8e1713d66ead800dbb53086bfa620b624802154f",
+  "zrodlo": "_robocze/przebiegi/20261213_093533_642056/MAL_I_19/03_Model_Uzytkowy_LowPoly/MAL_I_19_lowpoly.glb",
+  "fotografia_dna": "_D1A2445.jpg",
+  "wymiary_mm": [
+    94.145,
+    94.508,
+    198.422
+  ],
+  "trojkaty": 275130,
+  "bajty": 16300060,
+  "uwaga": "Usunięto pozostałości obrotnicy przy stopie. Płaskie dno uzupełniono z fotografii obiektu, wraz z etykietą. Dopasowanie jest przybliżone.",
+  "lokalna_korekta": true,
+  "wklesla_podstawa": false,
+  "srednica_dna_mm": 77.4,
+  "poprzednia_wersja": "_robocze/przebiegi/20261213_093533_642056/MAL_I_19/03_Model_Uzytkowy_LowPoly/MAL_I_19_lowpoly.glb"
+}
