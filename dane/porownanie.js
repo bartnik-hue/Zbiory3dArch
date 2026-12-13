@@ -539,16 +539,17 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_292_highpoly_1.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_292_highpoly_1.jpg?v=20261213-highpoly",
         "lowpoly": "porownanie-rendery/MAL_I_292_lowpoly_1.jpg"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_292_highpoly_2.jpg",
+        "highpoly": "porownanie-rendery/MAL_I_292_highpoly_2.jpg?v=20261213-highpoly",
         "lowpoly": "porownanie-rendery/MAL_I_292_lowpoly_2.jpg"
       }
     ],
-    "uwaga": "Usunięto biały fragment podestu przy krawędzi. Spód ma lokalne neutralne uzupełnienie; jego powierzchnia nie jest udokumentowana zdjęciem."
+    "uwaga": "HighPoly oczyszczono z podestu przy linii styku z drewnem. Usunięto biały fragment podestu przy krawędzi. Spód ma lokalne neutralne uzupełnienie; jego powierzchnia nie jest udokumentowana zdjęciem.",
+    "korektaHighPoly": true
   },
   {
     "slug": "MAL_I_611",
@@ -558,15 +559,16 @@ window.POROWNANIE = [
     "widoki": [
       {
         "nazwa": "Widok pod kątem",
-        "highpoly": "porownanie-rendery/MAL_I_611_highpoly_1.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_611_lowpoly_1.jpg"
+        "highpoly": "porownanie-rendery/MAL_I_611_highpoly_1.jpg?v=20261213-highpoly",
+        "lowpoly": "porownanie-rendery/MAL_I_611_lowpoly_1.jpg?v=20261213-highpoly"
       },
       {
         "nazwa": "Spód",
-        "highpoly": "porownanie-rendery/MAL_I_611_highpoly_2.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_611_lowpoly_2.jpg"
+        "highpoly": "porownanie-rendery/MAL_I_611_highpoly_2.jpg?v=20261213-highpoly",
+        "lowpoly": "porownanie-rendery/MAL_I_611_lowpoly_2.jpg?v=20261213-highpoly"
       }
     ],
-    "uwaga": "Usunięto resztki obrotnicy pod obiektem. Spód odtworzono orientacyjnie z fotografii; obrys i dopasowanie tekstury wymagają oględzin."
+    "uwaga": "Z HighPoly usunięto obrotnicę, zachowując widoczne na zdjęciach metalowe elementy pod podstawą. Usunięto resztki obrotnicy pod obiektem. Spód odtworzono orientacyjnie z fotografii; obrys i dopasowanie tekstury wymagają oględzin.",
+    "korektaHighPoly": true
   }
 ];

@@ -40,7 +40,10 @@
   }
 
   function showPair(target, object, view) {
-    const figures = [['HighPoly', '', view.highpoly], ['LowPoly', object.korekta ? 'po korekcie' : '', view.lowpoly]]
+    const figures = [
+      ['HighPoly', object.korektaHighPoly ? 'po korekcie' : '', view.highpoly],
+      ['LowPoly', object.korekta ? 'po korekcie' : '', view.lowpoly],
+    ]
       .map(([version, note, source]) => {
         const figure = document.createElement('figure');
         const caption = document.createElement('figcaption');
