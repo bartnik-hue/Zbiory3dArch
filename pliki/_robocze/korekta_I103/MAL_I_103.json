@@ -1,0 +1,15 @@
+{
+  "plik": "MAL_I_103_lowpoly_korekta_dna.glb",
+  "sha256": "0a3c3984a4f75da193cdbb94157d82f7cd1a5add00ca4fd12c50aebae50b2ea7",
+  "zrodlo": "_robocze/przebiegi/20261212_134016_407956/MAL_I_103/03_Model_Uzytkowy_LowPoly/MAL_I_103_lowpoly.glb",
+  "fotografia_dna": "_D1A5540.jpg",
+  "lokalna_korekta": true,
+  "wymiary_mm": [
+    134.839,
+    54.09,
+    200.018
+  ],
+  "trojkaty": 280204,
+  "bajty": 16734344,
+  "uwaga": "Usunięto przerysowaną fałdę przy krawędzi etykiety 103. Fragment siatki pod etykietą uzupełniono miejscowo na podstawie zachowanego kształtu i zdjęcia."
+}

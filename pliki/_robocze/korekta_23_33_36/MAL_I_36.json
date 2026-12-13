@@ -1,0 +1,19 @@
+{
+  "plik": "MAL_I_36_lowpoly_korekta_dna.glb",
+  "sha256": "17911e0e2b94d04b12551406c9e7011831e7bd099ee3143af90132ced602edc5",
+  "zrodlo": "_robocze/przebiegi/20261212_134016_407956/MAL_I_36/03_Model_Uzytkowy_LowPoly/MAL_I_36_lowpoly.glb",
+  "fotografia_dna": "_D1A8129.jpg",
+  "wymiary_mm": [
+    86.481,
+    79.013,
+    343.352
+  ],
+  "trojkaty": 280722,
+  "bajty": 17435256,
+  "srodki": [
+    "Obrót figury do pionu",
+    "Usunięcie artefaktów pod podstawą",
+    "Tekstura podstawy z pojedynczego zdjęcia"
+  ],
+  "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Domknięcie podstawy jest przybliżone i otrzymało teksturę z jednego zdjęcia."
+}

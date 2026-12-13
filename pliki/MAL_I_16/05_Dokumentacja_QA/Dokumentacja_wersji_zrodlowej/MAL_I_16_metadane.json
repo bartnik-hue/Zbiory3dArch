@@ -1,0 +1,141 @@
+{
+  "inventory_number": "MAL I.16",
+  "slug": "MAL_I_16",
+  "object_name": "Dzbanek huculski z uszami",
+  "collection": "Ceramika huculska – kolekcja ks. T. E. Kawali, Kuria Biskupia w Lublinie",
+  "processing_date": "2026-12-11 23:45",
+  "operator": "Zdjęcia: materiał dostarczony przez klienta | Opracowanie 3D: RealityScan 2.2 (AI Masking) + Blender 5.2",
+  "method_and_equipment": {
+    "method": "Fotogrametria wieloobrazowa (SfM / MVS) z maskami AI RealityScan",
+    "camera_model": "Canon EOS R5 C",
+    "lens": "EF100mm f/2.8L Macro IS USM",
+    "image_resolution_px": [
+      8192,
+      5464
+    ],
+    "exposure": "f/10, ISO 800",
+    "calibration_targets": "Przymiar L-kształtny + ColorChecker Classic: _D1A9995.jpg, _D1A9996.jpg, _D1A9997.jpg"
+  },
+  "photos": {
+    "source_folder": "I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.16",
+    "total_in_folder": 377,
+    "used_for_reconstruction": 374,
+    "excluded": [
+      "_D1A9995.jpg",
+      "_D1A9996.jpg",
+      "_D1A9997.jpg"
+    ]
+  },
+  "masks_used": true,
+  "point_cloud": {
+    "file": "01_Chmura_Punktow/MAL_I_16_chmura_punktow.xyz",
+    "format": "XYZRGB (ASCII, X Y Z R G B) – chmura kolorowa",
+    "points_count": 12000000,
+    "unit": "m",
+    "color_source": "tekstura 8K modelu HighPoly",
+    "spacing_3_regions_mm": [
+      {
+        "name": "Obszar 1: Góra obiektu",
+        "center_m": [
+          -0.058750152587890625,
+          0.00021611331612803042,
+          0.20720334351062775
+        ],
+        "radius_mm": 25.0,
+        "count": 348996,
+        "median_mm": 0.0346,
+        "p95_mm": 0.0722
+      },
+      {
+        "name": "Obszar 2: Część środkowa",
+        "center_m": [
+          -0.048035960644483566,
+          0.0011156726395711303,
+          0.13632957637310028
+        ],
+        "radius_mm": 25.0,
+        "count": 454048,
+        "median_mm": 0.0344,
+        "p95_mm": 0.0717
+      },
+      {
+        "name": "Obszar 3: Dolna partia / podstawa",
+        "center_m": [
+          -0.04444975033402443,
+          0.005812515038996935,
+          0.004233832936733961
+        ],
+        "radius_mm": 25.0,
+        "count": 209744,
+        "median_mm": 0.0347,
+        "p95_mm": 0.072
+      }
+    ],
+    "kontrola_koloru": {
+      "plik": "MAL_I_16_chmura_punktow.xyz",
+      "bajty": 461892765,
+      "probki_wierszy": 15000,
+      "wiersze_6_kolumn_proc": 100.0,
+      "kolor_w_zakresie_0_255": true,
+      "kolor_niestaly": true,
+      "srednia_rgb_probek": [
+        136.2,
+        104.1,
+        67.7
+      ],
+      "status": "spełnia"
+    }
+  },
+  "models": {
+    "high_poly": {
+      "file": "02_Model_Archiwalny_HighPoly/MAL_I_16_highpoly.obj",
+      "triangles": 10962077,
+      "vertices": 5481061,
+      "texture": {
+        "plik": "MAL_I_16_highpoly_u1_v1_diffuse.png",
+        "rozdzielczosc": [
+          8192,
+          8192
+        ]
+      }
+    },
+    "low_poly": {
+      "file": "03_Model_Uzytkowy_LowPoly/MAL_I_16_lowpoly.glb",
+      "file_size_mb": 15.06,
+      "triangles": 279806,
+      "textures": "BaseColor 4096² JPG + ORM 2048² + Normal 2048² (bake z HighPoly)",
+      "deviation_vs_highpoly_mm": {
+        "tol_mm": 1.0,
+        "median_mm": 0.007,
+        "mean_mm": 0.4725,
+        "p95_mm": 0.0332,
+        "p99_mm": 18.2869,
+        "max_mm": 30.4862,
+        "within_tol_pct": 96.612,
+        "probki": 300000
+      }
+    },
+    "stl_export": {
+      "file": "04_Eksport_Geometrii/MAL_I_16_geometria.stl",
+      "format": "Binary STL",
+      "triangles": 10961877,
+      "unit": "m"
+    }
+  },
+  "scale": {
+    "unit": "m (1 jednostka = 1 metr)",
+    "scaling_method": "Wysokość wg karty katalogowej: 220 mm (podstawa na kadrze _D1A9997 zasłonięta ramieniem przymiaru; kontrola z przymiaru 27,23 px/mm: ok. 226 mm, różnica 2,7% w granicach błędu perspektywy)",
+    "scale_factor": 0.008078562435771245,
+    "dimensions_model_mm": {
+      "height_Z": 220.71,
+      "width_X": 131.4,
+      "depth_Y": 85.26
+    },
+    "dimensions_catalogue": "Wysokość 22 cm; Ø brzucha z uszami 14 cm; Ø podstawy 8,2 cm"
+  },
+  "interpolated_or_filled_areas": [
+    "Podstawa wypoziomowana na Z = 0 według największej płaskiej powierzchni otoczki (spód z osobnej serii zdjęć, nie ścinany).",
+    "Materiał PBR ceramic_glazed: roughness 0.3, metallic 0.0 (stałe – szkliwo)."
+  ],
+  "warnings": []
+}

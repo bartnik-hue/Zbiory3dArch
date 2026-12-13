@@ -1,0 +1,16 @@
+{
+  "plik": "MAL_I_178_lowpoly_korekta_dna.glb",
+  "sha256": "4a3872fe7bd574847ad114497efd580c56db5a34cae7b8004a6b2e5379a5fa67",
+  "zrodlo": "_robocze/przebiegi/20261212_134016_407956/MAL_I_178/03_Model_Uzytkowy_LowPoly/MAL_I_178_lowpoly.glb",
+  "fotografia_dna": "_D1A9549.jpg",
+  "wymiary_mm": [
+    145.971,
+    122.119,
+    402.762
+  ],
+  "trojkaty": 272802,
+  "bajty": 15281004,
+  "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości skanu. Otwór pozostaje bez dna. Dolną krawędź i widoczną część wnętrza odtworzono w przybliżeniu według zdjęć.",
+  "otwor_otwarty": true,
+  "proporcja_otworu": 0.785
+}

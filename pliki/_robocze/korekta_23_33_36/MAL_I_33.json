@@ -1,0 +1,20 @@
+{
+  "plik": "MAL_I_33_lowpoly_korekta_dna.glb",
+  "sha256": "43b321165367f84283e24d1463cb7471ab9af6513b03fddac4c5c5bad4a6c722",
+  "zrodlo": "_robocze/przebiegi/20261212_134016_407956/MAL_I_33/03_Model_Uzytkowy_LowPoly/MAL_I_33_lowpoly.glb",
+  "fotografia_dna": "_D1A8440.jpg",
+  "wymiary_mm": [
+    129.376,
+    93.046,
+    370.019
+  ],
+  "trojkaty": 276562,
+  "bajty": 16504796,
+  "srodki": [
+    "Obrót figury do pionu",
+    "Usunięcie artefaktów pod podstawą",
+    "Tekstura podstawy z pojedynczego zdjęcia",
+    "Wypełnienie ubytku siatki pod lewą stopą"
+  ],
+  "uwaga": "Figurę ustawiono pionowo i usunięto pozostałości pod podstawą. Ubytek pod lewą stopą wypełniono przybliżoną powierzchnią. Tekstura spodu pochodzi z jednego zdjęcia."
+}

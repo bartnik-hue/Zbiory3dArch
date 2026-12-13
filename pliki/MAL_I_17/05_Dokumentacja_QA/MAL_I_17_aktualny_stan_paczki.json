@@ -1,0 +1,36 @@
+{
+  "obiekt": "MAL_I_17",
+  "sygnatura": "MAL I.17",
+  "GLB_do_wydania": "MAL_I_17_lowpoly.glb",
+  "projekt_roboczy": "06_Projekt_Roboczy/MAL_I_17.rsproj (zdjęcia na I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.17)",
+  "chmura_xyz": "XYZRGB kolorowa: spełnia",
+  "geometria_obj_glb": "100.000% do 1 mm",
+  "STL_vs_OBJ_liczba_trojkatow": "zgodna",
+  "wymiary_mm": {
+    "X": 109.84,
+    "Y": 95.3,
+    "Z": 150.03
+  },
+  "high_poly": {
+    "OBJ": "MAL_I_17_highpoly.obj",
+    "trojkaty_obj": 10632824,
+    "wierzcholki_obj": 5316412
+  },
+  "eksport_STL": {
+    "MAL_I_17_geometria.stl": 10632824
+  },
+  "liczba_punktow_XYZ": 12000000,
+  "low_poly": {
+    "plik": "MAL_I_17_lowpoly.glb",
+    "bajty": 16020004,
+    "trojkaty": 279974
+  },
+  "biezace_pomiary": [
+    "Pomiary_biezace\\MAL_I_17_mapa_odchylek.png",
+    "Pomiary_biezace\\MAL_I_17_obj_glb.json",
+    "Pomiary_biezace\\MAL_I_17_xyz.json",
+    "Pomiary_biezace\\MAL_I_17_xyz.png"
+  ],
+  "ostrzezenia": [],
+  "jednostka": "m"
+}

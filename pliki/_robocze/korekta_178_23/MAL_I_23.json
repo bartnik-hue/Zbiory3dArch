@@ -1,0 +1,15 @@
+{
+  "plik": "MAL_I_23_lowpoly_korekta_dna.glb",
+  "sha256": "6d3b923ba289ec592b1d71ff937b19e9d5113a301af360e93505b43858ca710c",
+  "zrodlo": "_robocze/przebiegi/20261212_134016_407956/MAL_I_23/03_Model_Uzytkowy_LowPoly/MAL_I_23_lowpoly.glb",
+  "fotografia_dna": "_D1A3232.jpg",
+  "wymiary_mm": [
+    93.745,
+    93.822,
+    184.492
+  ],
+  "trojkaty": 281782,
+  "bajty": 18039468,
+  "uwaga": "Dno uzupełnione z pojedynczego zdjęcia. Styk z zachowaną stopą wyrównano i dopasowano kolorystycznie. Geometria uzupełnienia jest przybliżona.",
+  "srednica_dna_mm": 84.385
+}
