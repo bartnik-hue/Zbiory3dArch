@@ -1,0 +1,38 @@
+{
+  "obiekt": "MAL_I_19",
+  "sygnatura": "MAL I.19",
+  "GLB_do_wydania": "MAL_I_19_lowpoly.glb",
+  "projekt_roboczy": "06_Projekt_Roboczy/MAL_I_19.rsproj (zdjęcia na I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.19)",
+  "chmura_xyz": "XYZRGB kolorowa: spełnia",
+  "geometria_obj_glb": "100.000% do 1 mm",
+  "STL_vs_OBJ_liczba_trojkatow": "zgodna",
+  "wymiary_mm": {
+    "X": 118.32,
+    "Y": 105.22,
+    "Z": 220.4
+  },
+  "high_poly": {
+    "OBJ": "MAL_I_19_highpoly.obj",
+    "trojkaty_obj": 5844243,
+    "wierzcholki_obj": 2922145
+  },
+  "eksport_STL": {
+    "MAL_I_19_geometria.stl": 5844243
+  },
+  "liczba_punktow_XYZ": 12000000,
+  "low_poly": {
+    "plik": "MAL_I_19_lowpoly.glb",
+    "bajty": 15518484,
+    "trojkaty": 279953
+  },
+  "biezace_pomiary": [
+    "Pomiary_biezace\\MAL_I_19_mapa_odchylek.png",
+    "Pomiary_biezace\\MAL_I_19_obj_glb.json",
+    "Pomiary_biezace\\MAL_I_19_xyz.json",
+    "Pomiary_biezace\\MAL_I_19_xyz.png"
+  ],
+  "ostrzezenia": [
+    "Raport odtworzono dla zapisanej wersji GLB, bez ponownego liczenia siatki i tekstur."
+  ],
+  "jednostka": "m"
+}

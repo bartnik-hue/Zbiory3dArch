@@ -1,0 +1,39 @@
+{
+  "obiekt": "MAL_I_48",
+  "sygnatura": "MAL I.48",
+  "GLB_do_wydania": "MAL_I_48_lowpoly.glb",
+  "projekt_roboczy": "06_Projekt_Roboczy/MAL_I_48.rsproj (zdjęcia na I:\\Archidiecezja 3D - eksport\\JPG\\MAL I.48)",
+  "chmura_xyz": "XYZRGB kolorowa: spełnia",
+  "geometria_obj_glb": "100.000% do 1 mm",
+  "STL_vs_OBJ_liczba_trojkatow": "zgodna",
+  "wymiary_mm": {
+    "X": 309.59,
+    "Y": 270.07,
+    "Z": 299.09
+  },
+  "high_poly": {
+    "OBJ": "MAL_I_48_highpoly.obj",
+    "trojkaty_obj": 14961296,
+    "wierzcholki_obj": 7480749
+  },
+  "eksport_STL": {
+    "MAL_I_48_geometria.stl": 14961296
+  },
+  "liczba_punktow_XYZ": 12000000,
+  "low_poly": {
+    "plik": "MAL_I_48_lowpoly.glb",
+    "bajty": 16755068,
+    "trojkaty": 279965
+  },
+  "biezace_pomiary": [
+    "Pomiary_biezace\\MAL_I_48_mapa_odchylek.png",
+    "Pomiary_biezace\\MAL_I_48_obj_glb.json",
+    "Pomiary_biezace\\MAL_I_48_xyz.json",
+    "Pomiary_biezace\\MAL_I_48_xyz.png"
+  ],
+  "ostrzezenia": [
+    "Odbiór wizualny oczekuje. Dokładność względem oryginału niepotwierdzona.",
+    "Główny komponent: 225/273 zdjęć, w tym 0/13 ujęć spodu."
+  ],
+  "jednostka": "m"
+}
