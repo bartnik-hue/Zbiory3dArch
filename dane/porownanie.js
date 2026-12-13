@@ -146,12 +146,12 @@ window.POROWNANIE = [
       {
         "nazwa": "Widok pod kątem",
         "highpoly": "porownanie-rendery/MAL_I_22_highpoly_bez_stolu_1.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_22_lowpoly_1.jpg"
+        "lowpoly": "porownanie-rendery/MAL_I_22_lowpoly_1.jpg?v=rant-r2"
       },
       {
         "nazwa": "Spód",
         "highpoly": "porownanie-rendery/MAL_I_22_highpoly_bez_stolu_2.jpg",
-        "lowpoly": "porownanie-rendery/MAL_I_22_lowpoly_2.jpg"
+        "lowpoly": "porownanie-rendery/MAL_I_22_lowpoly_2.jpg?v=rant-r2"
       }
     ],
     "uwaga": "Dno dodano na podstawie pojedynczego zdjęcia. Dolną krawędź wyrównano do okręgu. Kształt i obrót dna są przybliżone.",

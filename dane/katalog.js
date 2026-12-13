@@ -713,7 +713,7 @@ window.KATALOG = {
    "historia": "Obiekt stanowi integralną część kolekcji ceramiki huculskiej i sztuki cerkiewnej śp. księdza Tadeusza Eugeniusza Kawali (8.04.1951 r.-23.IV.2009 r.), kolekcjonera ceramiki huculskiej znawcy sztuki cerkiewnej.",
    "stan": "Bardzo dobry-. Małe odpryski szkliwa na stopie.",
    "miniatura": "miniatury/MAL_I_22.jpg",
-   "model": "pliki/robocze/korekta_dna_22_23/MAL_I_22_lowpoly_korekta_dna.glb",
+   "model": "pliki/robocze/korekta_dna_22_23/MAL_I_22_lowpoly_korekta_rantu.glb",
    "pomiary": {
     "wymiary_model_mm": {
      "wysokosc": 154.442,
@@ -722,7 +722,7 @@ window.KATALOG = {
     },
     "glb": {
      "trojkaty": 280648,
-     "mb": 16.24
+     "mb": 16.59
     },
     "odchylka": null,
     "korekta": {
@@ -730,17 +730,21 @@ window.KATALOG = {
      "srednica_mm": 86.251,
      "zdobiona_strona": false,
      "otwor_otwarty": false,
-     "metadane": "pliki/robocze/korekta_dna_22_23/MAL_I_22.json"
+     "metadane": "pliki/robocze/korekta_dna_22_23/MAL_I_22_korekta_rantu.json"
     },
     "obrazy": [
      {
       "src": "pliki/robocze/korekta_dna_22_23/MAL_I_22_porownanie.jpg",
       "opis": "Porównanie podstawy przed i po korekcie"
+     },
+     {
+      "src": "pliki/robocze/korekta_dna_22_23/MAL_I_22_rant_porownanie.jpg",
+      "opis": "Rant stopy przed i po korekcie mapowania tekstury"
      }
     ]
    },
    "wersja_robocza": true,
-   "uwaga_modelu": "Dno dodano na podstawie pojedynczego zdjęcia. Dolną krawędź wyrównano do okręgu. Kształt i obrót dna są przybliżone.",
+   "uwaga_modelu": "Dno dodano na podstawie pojedynczego zdjęcia. Dolną krawędź wyrównano do okręgu. Kształt i obrót dna są przybliżone. Na bocznym rancie poprawiono mapowanie tekstury.",
    "highpoly_bez_stolu": {
     "trojkaty": 4402845,
     "spod": "porownanie-rendery/MAL_I_22_highpoly_bez_stolu_2.jpg"

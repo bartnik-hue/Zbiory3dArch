@@ -1,0 +1,16 @@
+{
+  "plik": "MAL_I_22_lowpoly_korekta_rantu.glb",
+  "sha256": "a4eefe669ddc8c82528b576e5331013c593201bf7d8a8010d4fc3b8209400769",
+  "zrodlo": "MAL_I_22/03_Model_Uzytkowy_LowPoly/MAL_I_22_lowpoly.glb",
+  "fotografia_dna": "_D1A0817.jpg",
+  "wymiary_mm": [
+    102.657,
+    102.834,
+    154.442
+  ],
+  "trojkaty": 280648,
+  "bajty": 16588628,
+  "srednica_dna_mm": 86.251,
+  "poprzednia_wersja": "MAL_I_22_lowpoly_korekta_dna.glb",
+  "uwaga": "Boczny pas wstawionego dna otrzymał własne UV i teksturę z fotografii gliny, dopasowaną do krawędzi skanu. Pozycje wszystkich trójkątów zweryfikowano względem poprzedniej wersji."
+}
