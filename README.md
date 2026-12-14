@@ -1,4 +1,4 @@
-# Zbiory w trzech wymiarach — Archidiecezja Lubelska
+# Świątynie trzech obrządków. Digitalizacja najcenniejszych zbiorów Archidiecezji Lubelskiej wraz z udostępnieniem w sieci - etap V.
 
 Przeglądarka modeli 3D obiektów ze zbiorów Kurii Biskupiej i Muzeum Diecezjalnego w Lublinie
 (ceramika huculska, rzeźba ludowa i barokowa). Kolorystyka i kroje pisma nawiązują do

@@ -4,17 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#191e26">
-  <title>Porównanie modeli — Zbiory w trzech wymiarach</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="porownanie.css">
+  <title>Porównanie modeli 3D · Świątynie trzech obrządków. Digitalizacja najcenniejszych zbiorów Archidiecezji Lubelskiej wraz z udostępnieniem w sieci - etap V.</title>
+  <link rel="stylesheet" href="style.css?v=etap-v">
+  <link rel="stylesheet" href="porownanie.css?v=20261214">
+  <script defer src="dane/katalog.js?v=20261213-miniatury-178"></script>
   <script defer src="dane/porownanie.js?v=20261213-miniatury-178"></script>
-  <script defer src="porownanie.js?v=20261213-miniatury-178"></script>
+  <script defer src="porownanie.js?v=20261214"></script>
 </head>
 <body class="porownywarka">
+  <a class="przejdz-do-tresci" href="#widok">Przejdź do treści</a>
   <header class="porownywarka__naglowek">
     <div class="porownywarka__belka">
       <a href="index.html">← Katalog zbiorów</a>
-      <span>Archidiecezja Lubelska</span>
+      <span>Świątynie trzech obrządków</span>
     </div>
     <div class="porownywarka__wstep">
       <h1>Porównanie modeli 3D</h1>
@@ -22,7 +24,7 @@
       <p>Na potrzeby renderu HighPoly ustawiono w orientacji LowPoly. Jeśli korekta zmieniła skalę, zastosowano ją również w renderze HighPoly. Pliki źródłowe zachowują własne współrzędne.</p>
     </div>
   </header>
-  <main class="porownywarka__uklad">
+  <main class="porownywarka__uklad" id="widok" tabindex="-1">
     <aside class="porownywarka__panel" aria-labelledby="porownywarka-obiekty">
       <div class="porownywarka__filtr">
         <h2 id="porownywarka-obiekty">Obiekty</h2>
@@ -42,17 +44,33 @@
             <p class="porownywarka__sygnatura" id="porownywarka-sygnatura"></p>
             <h2 id="porownywarka-tytul" tabindex="-1"></h2>
           </div>
-          <div class="porownywarka__nawigacja" aria-label="Sąsiednie obiekty">
+          <div class="porownywarka__nawigacja" role="group" aria-label="Sąsiednie obiekty">
             <button type="button" id="porownywarka-poprzedni" aria-label="Poprzedni obiekt" title="Poprzedni obiekt">←</button>
             <button type="button" id="porownywarka-nastepny" aria-label="Następny obiekt" title="Następny obiekt">→</button>
           </div>
         </div>
         <a id="porownywarka-model" class="porownywarka__model" href="index.html">Otwórz kartę obiektu ↗</a>
+        <details id="porownywarka-opis-tekstowy" class="porownywarka__opis-tekstowy" hidden>
+          <summary>Opis obiektu z katalogu</summary>
+          <p id="porownywarka-opis-katalogowy"></p>
+        </details>
         <p id="porownywarka-uwaga" class="porownywarka__uwaga" hidden></p>
         <div id="porownywarka-ujecia"></div>
       </div>
     </section>
   </main>
+
+  <footer>
+    <section class="dofinansowanie" aria-labelledby="dofinansowanie-tytul">
+      <div class="dofinansowanie__inner">
+        <img src="logo_MKiDN.png" alt="Ministerstwo Kultury i Dziedzictwa Narodowego" width="1536" height="432">
+        <div>
+          <h2 id="dofinansowanie-tytul">Dofinansowanie</h2>
+          <p>Dofinansowano ze środków Ministra Kultury i Dziedzictwa Narodowego pochodzących z Funduszu Promocji Kultury – państwowego funduszu celowego</p>
+        </div>
+      </div>
+    </section>
+  </footer>
 
   <dialog id="porownywarka-zoom" class="porownywarka__zoom" aria-labelledby="porownywarka-zoom-tytul">
     <div class="porownywarka__zoom-naglowek">

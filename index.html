@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="theme-color" content="#2b6cb0">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zbiory w trzech wymiarach — Archidiecezja Lubelska</title>
+<title>Świątynie trzech obrządków. Digitalizacja najcenniejszych zbiorów Archidiecezji Lubelskiej wraz z udostępnieniem w sieci - etap V.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=etap-v">
 <script type="importmap">
 { "imports": {
   "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
@@ -18,11 +18,12 @@
 <script src="dane/katalog.js?v=20261213-miniatury-178"></script>
 </head>
 <body>
+<a class="przejdz-do-tresci" href="#widok">Przejdź do treści</a>
 <header class="masthead">
   <div class="masthead__inner">
     <a class="masthead__home" href="#/">
       <span class="masthead__kicker">Archidiecezja Lubelska · Kuria i Muzeum Diecezjalne w Lublinie</span>
-      <span class="masthead__title">Zbiory w trzech wymiarach</span>
+      <span class="masthead__title">Świątynie trzech obrządków</span>
     </a>
     <div class="masthead__prawa">
       <nav class="masthead__nav" aria-label="Działy">
@@ -35,9 +36,25 @@
   </div>
 </header>
 
-<main id="widok" tabindex="-1"></main>
+<main id="widok" tabindex="-1">
+  <section class="wstep">
+    <div>
+      <h1>Świątynie trzech obrządków.<span class="wstep__podtytul"> Digitalizacja najcenniejszych zbiorów Archidiecezji Lubelskiej wraz z udostępnieniem w sieci - etap V.</span></h1>
+    </div>
+    <noscript><p>Do otwarcia katalogu i modeli 3D potrzebny jest JavaScript.</p></noscript>
+  </section>
+</main>
 
 <footer class="stopka">
+  <section class="dofinansowanie" aria-labelledby="dofinansowanie-tytul">
+    <div class="dofinansowanie__inner">
+      <img src="logo_MKiDN.png" alt="Ministerstwo Kultury i Dziedzictwa Narodowego" width="1536" height="432">
+      <div>
+        <h2 id="dofinansowanie-tytul">Dofinansowanie</h2>
+        <p>Dofinansowano ze środków Ministra Kultury i Dziedzictwa Narodowego pochodzących z Funduszu Promocji Kultury – państwowego funduszu celowego</p>
+      </div>
+    </div>
+  </section>
   <div class="stopka__inner">
     <div>
       <p>Dokumentacja fotogrametryczna obiektów ze zbiorów Kurii Biskupiej i Muzeum Diecezjalnego w Lublinie.
@@ -48,6 +65,6 @@
   </div>
 </footer>
 
-<script type="module" src="app.js?v=20261213-miniatury-178"></script>
+<script type="module" src="app.js?v=etap-v"></script>
 </body>
 </html>

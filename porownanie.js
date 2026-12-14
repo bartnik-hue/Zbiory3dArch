@@ -1,12 +1,20 @@
 (() => {
   const element = (id) => document.getElementById(`porownywarka-${id}`);
   const data = Array.isArray(window.POROWNANIE) ? window.POROWNANIE : [];
+  const descriptions = new Map((window.KATALOG?.obiekty || []).map(({ slug, opis }) => [slug, opis]));
   const bySlug = new Map(data.map((object, index) => [object.slug, index]));
   const search = element('szukaj');
   const list = element('lista');
   const zoom = element('zoom');
   let activeIndex = 0;
   let zoomButton;
+
+  document.querySelector('.przejdz-do-tresci').addEventListener('click', (event) => {
+    event.preventDefault();
+    const main = document.getElementById('widok');
+    main.focus({ preventScroll: true });
+    main.scrollIntoView();
+  });
 
   function normalize(value) {
     return value.toLocaleLowerCase('pl').normalize('NFD').replace(/\p{Diacritic}/gu, '').replaceAll('ł', 'l');
@@ -36,7 +44,7 @@
       return item;
     });
     list.replaceChildren(...entries);
-    element('liczba').textContent = results.length ? `${results.length} / ${data.length}` : 'Brak pasujących obiektów';
+    element('liczba').textContent = results.length ? `Wyświetlane obiekty: ${results.length} z ${data.length}` : 'Brak pasujących obiektów';
   }
 
   function showPair(target, object, view) {
@@ -65,7 +73,7 @@
           return figure;
         }
         const image = document.createElement('img');
-        image.alt = `${object.sygnatura} · ${version} · ${view.nazwa}`;
+        image.alt = `${view.nazwa}: ${object.nazwa} (${object.sygnatura}), ${version}${note ? ` ${note}` : ''}`;
         image.decoding = 'async';
         image.addEventListener('error', () => {
           image.remove();
@@ -108,6 +116,11 @@
     const object = data[activeIndex];
     element('sygnatura').textContent = object.sygnatura;
     element('tytul').textContent = object.nazwa;
+    document.title = `${object.nazwa} (${object.sygnatura}) · Porównanie modeli 3D · Świątynie trzech obrządków`;
+    const description = descriptions.get(object.slug);
+    element('opis-katalogowy').textContent = description || '';
+    element('opis-tekstowy').hidden = !description;
+    element('opis-tekstowy').open = false;
     element('uwaga').textContent = object.uwaga || '';
     element('uwaga').hidden = !object.uwaga;
     element('model').href = `index.html#/obiekt/${object.slug}`;
@@ -134,11 +147,13 @@
   element('poprzedni').addEventListener('click', () => move(-1));
   element('nastepny').addEventListener('click', () => move(1));
   window.addEventListener('hashchange', () => {
+    if (location.hash === '#widok') return;
+    if (zoom.open) zoom.close();
     showObject();
     element('tytul').focus();
   });
   zoom.addEventListener('close', () => {
     element('zoom-para').replaceChildren();
-    zoomButton?.focus();
+    if (zoomButton?.isConnected) zoomButton.focus();
   });
 })();
